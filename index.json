@@ -1,6 +1,6 @@
 {
   "org": "avnet-iotconnect",
-  "generated": "2026-11-23T18:57:56Z",
+  "generated": "2026-11-30T15:00:45Z",
   "pagesUrl": "https://avnet-iotconnect.github.io/iotc-index/",
   "imageBase": "https://saleshosted.z13.web.core.windows.net/images/boards/",
   "imageLocalBase": "assets/boards/",
@@ -11,8 +11,8 @@
       "slug": "amd",
       "logo": "assets/brand/amd-logo.svg",
       "info": null,
-      "boards": 4,
-      "listings": 2
+      "boards": 6,
+      "listings": 7
     },
     {
       "name": "Amphenol",
@@ -340,15 +340,15 @@
     "topics": [
       {
         "tag": "edge-ai",
-        "count": 83
+        "count": 84
       },
       {
         "tag": "vision",
-        "count": 48
+        "count": 49
       },
       {
         "tag": "sensors",
-        "count": 36
+        "count": 39
       },
       {
         "tag": "gateway",
@@ -415,16 +415,20 @@
         "count": 12
       },
       {
+        "tag": "fpga",
+        "count": 11
+      },
+      {
         "tag": "webrtc",
         "count": 11
       },
       {
-        "tag": "secure-element",
+        "tag": "industrial",
         "count": 9
       },
       {
-        "tag": "fpga",
-        "count": 8
+        "tag": "secure-element",
+        "count": 9
       },
       {
         "tag": "at-commands",
@@ -432,10 +436,6 @@
       },
       {
         "tag": "gesture",
-        "count": 7
-      },
-      {
-        "tag": "industrial",
         "count": 7
       },
       {
@@ -447,6 +447,10 @@
         "count": 7
       },
       {
+        "tag": "robotics",
+        "count": 7
+      },
+      {
         "tag": "x509",
         "count": 7
       },
@@ -455,20 +459,16 @@
         "count": 6
       },
       {
-        "tag": "robotics",
-        "count": 6
-      },
-      {
         "tag": "vlm",
         "count": 6
       },
       {
-        "tag": "cellular",
+        "tag": "anomaly-detection",
         "count": 5
       },
       {
-        "tag": "anomaly-detection",
-        "count": 4
+        "tag": "cellular",
+        "count": 5
       },
       {
         "tag": "hailo",
@@ -503,6 +503,10 @@
         "count": 3
       },
       {
+        "tag": "motor-control",
+        "count": 3
+      },
+      {
         "tag": "smart-home",
         "count": 3
       },
@@ -532,10 +536,6 @@
       },
       {
         "tag": "mlops",
-        "count": 2
-      },
-      {
-        "tag": "motor-control",
         "count": 2
       },
       {
@@ -832,6 +832,15 @@
         "framework": "eIQ Time Series Studio",
         "vendor": "NXP",
         "link": "https://www.nxp.com/design/design-center/software/eiq-ai-development-environment/eiq-time-series-studio:EIQ-TIME-SERIES-STUDIO",
+        "count": 1
+      },
+      {
+        "model": "kria-motor-anomaly",
+        "name": "Robust Z-Score Motor Baseline (median/MAD)",
+        "task": "motor anomaly detection / condition monitoring",
+        "framework": "pure-Python on-device statistics",
+        "vendor": "Avnet (custom)",
+        "link": "https://github.com/avnet-iotconnect/iotc-python-lite-sdk-demos/tree/main/amd-kria-kd240/motor-ai-demo",
         "count": 1
       },
       {
@@ -2031,6 +2040,70 @@
         "listings": 1
       },
       {
+        "slug": "sk-kd240-g",
+        "vendor": "AMD",
+        "name": "Kria KD240 Drives Starter Kit",
+        "partNumber": "SK-KD240-G",
+        "image": null,
+        "imageLocal": "assets/boards/SK-KD240-G.png",
+        "link": "https://www.amd.com/en/products/system-on-modules/kria/k24/kd240-drives-starter-kit.html",
+        "buy": "https://www.newark.com/amd/sk-kd240-g/starter-kit-zynq-ultrascale-mpsoc/dp/83AK4855",
+        "qualifications": [],
+        "tags": [],
+        "resources": [
+          {
+            "kind": "buy",
+            "title": "Buy SK-KD240-G on Newark",
+            "url": "https://www.newark.com/amd/sk-kd240-g/starter-kit-zynq-ultrascale-mpsoc/dp/83AK4855"
+          },
+          {
+            "kind": "quickstart",
+            "title": "Python Lite SDK — Kria KD240 QuickStart",
+            "url": "https://github.com/avnet-iotconnect/iotc-python-lite-sdk-demos/tree/main/amd-kria-kd240"
+          },
+          {
+            "kind": "doc",
+            "title": "AMD Kria KD240 Drives Starter Kit",
+            "url": "https://www.amd.com/en/products/system-on-modules/kria/k24/kd240-drives-starter-kit.html"
+          }
+        ],
+        "integrator": "AMD",
+        "maker": "AMD",
+        "listings": 2
+      },
+      {
+        "slug": "sk-kr260-g",
+        "vendor": "AMD",
+        "name": "Kria KR260 Robotics Starter Kit",
+        "partNumber": "SK-KR260-G",
+        "image": null,
+        "imageLocal": "assets/boards/SK-KR260-G.png",
+        "link": "https://www.amd.com/en/products/system-on-modules/kria/k26/kr260-robotics-starter-kit.html",
+        "buy": "https://www.newark.com/amd/sk-kr260-g/starter-kit-robotics-mpsoc/dp/33AK7080",
+        "qualifications": [],
+        "tags": [],
+        "resources": [
+          {
+            "kind": "buy",
+            "title": "Buy SK-KR260-G on Newark",
+            "url": "https://www.newark.com/amd/sk-kr260-g/starter-kit-robotics-mpsoc/dp/33AK7080"
+          },
+          {
+            "kind": "quickstart",
+            "title": "Python Lite SDK — Kria KR260 QuickStart",
+            "url": "https://github.com/avnet-iotconnect/iotc-python-lite-sdk-demos/tree/main/amd-kria-kr260"
+          },
+          {
+            "kind": "doc",
+            "title": "AMD Kria KR260 Robotics Starter Kit",
+            "url": "https://www.amd.com/en/products/system-on-modules/kria/k26/kr260-robotics-starter-kit.html"
+          }
+        ],
+        "integrator": "AMD",
+        "maker": "AMD",
+        "listings": 2
+      },
+      {
         "slug": "sk-kv260-g",
         "vendor": "AMD",
         "name": "Kria KV260 Vision AI Starter Kit",
@@ -2038,17 +2111,33 @@
         "image": "https://www.amd.com/content/dam/amd/en/images/products/som/2362834-kv260-product.jpg",
         "imageLocal": null,
         "link": "https://www.amd.com/en/products/system-on-modules/kria/k26/kv260-vision-starter-kit.html",
-        "buy": null,
+        "buy": "https://www.newark.com/amd/sk-kv260-g/vision-ai-startr-kit-arm-cortex/dp/26AM6575",
         "qualifications": [
           "Greengrass"
         ],
         "tags": [
           "Greengrass"
         ],
-        "resources": [],
+        "resources": [
+          {
+            "kind": "buy",
+            "title": "Buy SK-KV260-G on Newark",
+            "url": "https://www.newark.com/amd/sk-kv260-g/vision-ai-startr-kit-arm-cortex/dp/26AM6575"
+          },
+          {
+            "kind": "quickstart",
+            "title": "Python Lite SDK — Kria KV260 QuickStart",
+            "url": "https://github.com/avnet-iotconnect/iotc-python-lite-sdk-demos/tree/main/amd-kria-kv260"
+          },
+          {
+            "kind": "doc",
+            "title": "AMD Kria KV260 Vision AI Starter Kit",
+            "url": "https://www.amd.com/en/products/system-on-modules/kria/k26/kv260-vision-starter-kit.html"
+          }
+        ],
         "integrator": "AMD",
         "maker": "AMD",
-        "listings": 0
+        "listings": 1
       },
       {
         "slug": "msc-sm2s-imx8plus",
@@ -3946,14 +4035,14 @@
     ]
   },
   "counts": {
-    "total": 237,
+    "total": 242,
     "manufacturers": 17,
-    "boards": 101,
+    "boards": 103,
     "sdks": 28,
     "tools": 6,
-    "examples": 203,
-    "models": 25,
-    "guides": 92,
+    "examples": 208,
+    "models": 26,
+    "guides": 95,
     "demos": 13,
     "partners": 9
   },
@@ -16822,6 +16911,265 @@
       ],
       "makers": [
         "Arduino"
+      ]
+    },
+    {
+      "repo": "iotc-python-lite-sdk-demos",
+      "url": "https://github.com/avnet-iotconnect/iotc-python-lite-sdk-demos/tree/main/amd-kria-kv260/system-monitor-demo",
+      "displayName": "Kria KV260 — System & Accelerator Monitor",
+      "description": "Streams CPU and RAM utilisation, the three SOM die temperatures, and 5V rail voltage, current, and power from the Kria KV260 to /IOTCONNECT every 10 seconds. Cloud commands list, load, and unload programmable-logic accelerator apps through xmutil and dfx-mgr — fleet-style FPGA app management with no SSH session required.",
+      "category": "sample",
+      "status": "beta",
+      "release": null,
+      "languages": [
+        "Python"
+      ],
+      "features": [
+        "fpga",
+        "sensors"
+      ],
+      "stars": 3,
+      "updated": "2026-11-20T18:44:15Z",
+      "image": null,
+      "dashboards": [],
+      "photos": [],
+      "models": [],
+      "described": true,
+      "hidden": false,
+      "id": "kria-kv260-system-accelerator-monitor",
+      "boards": [
+        {
+          "slug": "sk-kv260-g",
+          "vendor": "AMD",
+          "name": "Kria KV260 Vision AI Starter Kit",
+          "maker": "AMD",
+          "partNumber": "SK-KV260-G",
+          "image": "https://www.amd.com/content/dam/amd/en/images/products/som/2362834-kv260-product.jpg"
+        }
+      ],
+      "board": {
+        "slug": "sk-kv260-g",
+        "vendor": "AMD",
+        "name": "Kria KV260 Vision AI Starter Kit",
+        "maker": "AMD",
+        "partNumber": "SK-KV260-G",
+        "image": "https://www.amd.com/content/dam/amd/en/images/products/som/2362834-kv260-product.jpg"
+      },
+      "manufacturers": [
+        "AMD"
+      ],
+      "makers": [
+        "AMD"
+      ]
+    },
+    {
+      "repo": "iotc-python-lite-sdk-demos",
+      "url": "https://github.com/avnet-iotconnect/iotc-python-lite-sdk-demos/tree/main/amd-kria-kr260/system-monitor-demo",
+      "displayName": "Kria KR260 — System & Accelerator Monitor",
+      "description": "Streams CPU and RAM utilisation, the three SOM die temperatures, and 5V rail voltage, current, and power from the Kria KR260 to /IOTCONNECT every 10 seconds. Cloud commands list, load, and unload programmable-logic accelerator apps through xmutil and dfx-mgr — fleet-style FPGA app management with no SSH session required.",
+      "category": "sample",
+      "status": "beta",
+      "release": null,
+      "languages": [
+        "Python"
+      ],
+      "features": [
+        "fpga",
+        "sensors"
+      ],
+      "stars": 3,
+      "updated": "2026-11-20T18:44:15Z",
+      "image": null,
+      "dashboards": [],
+      "photos": [],
+      "models": [],
+      "described": true,
+      "hidden": false,
+      "id": "kria-kr260-system-accelerator-monitor",
+      "boards": [
+        {
+          "slug": "sk-kr260-g",
+          "vendor": "AMD",
+          "name": "Kria KR260 Robotics Starter Kit",
+          "maker": "AMD",
+          "partNumber": "SK-KR260-G",
+          "imageLocal": "assets/boards/SK-KR260-G.png"
+        }
+      ],
+      "board": {
+        "slug": "sk-kr260-g",
+        "vendor": "AMD",
+        "name": "Kria KR260 Robotics Starter Kit",
+        "maker": "AMD",
+        "partNumber": "SK-KR260-G",
+        "imageLocal": "assets/boards/SK-KR260-G.png"
+      },
+      "manufacturers": [
+        "AMD"
+      ],
+      "makers": [
+        "AMD"
+      ]
+    },
+    {
+      "repo": "iotc-python-lite-sdk-demos",
+      "url": "https://github.com/avnet-iotconnect/iotc-python-lite-sdk-demos/tree/main/amd-kria-kd240/system-monitor-demo",
+      "displayName": "Kria KD240 — System & Accelerator Monitor",
+      "description": "Streams CPU and RAM utilisation, the three SOM die temperatures, and 5V rail voltage, current, and power from the Kria KD240 to /IOTCONNECT every 10 seconds. Cloud commands list, load, and unload programmable-logic accelerator apps through xmutil and dfx-mgr — fleet-style FPGA app management with no SSH session required.",
+      "category": "sample",
+      "status": "beta",
+      "release": null,
+      "languages": [
+        "Python"
+      ],
+      "features": [
+        "fpga",
+        "sensors"
+      ],
+      "stars": 3,
+      "updated": "2026-11-20T18:44:15Z",
+      "image": null,
+      "dashboards": [],
+      "photos": [],
+      "models": [],
+      "described": true,
+      "hidden": false,
+      "id": "kria-kd240-system-accelerator-monitor",
+      "boards": [
+        {
+          "slug": "sk-kd240-g",
+          "vendor": "AMD",
+          "name": "Kria KD240 Drives Starter Kit",
+          "maker": "AMD",
+          "partNumber": "SK-KD240-G",
+          "imageLocal": "assets/boards/SK-KD240-G.png"
+        }
+      ],
+      "board": {
+        "slug": "sk-kd240-g",
+        "vendor": "AMD",
+        "name": "Kria KD240 Drives Starter Kit",
+        "maker": "AMD",
+        "partNumber": "SK-KD240-G",
+        "imageLocal": "assets/boards/SK-KD240-G.png"
+      },
+      "manufacturers": [
+        "AMD"
+      ],
+      "makers": [
+        "AMD"
+      ]
+    },
+    {
+      "repo": "iotc-python-lite-sdk-demos",
+      "url": "https://github.com/avnet-iotconnect/iotc-python-lite-sdk-demos/tree/main/amd-kria-kr260/inspection-demo",
+      "displayName": "Kria KR260 — Machine-Vision Inspection Cell",
+      "description": "Turns the Kria KR260 into a compact machine-vision inspection cell: a USB camera compares each capture against a golden reference image and streams pass/fail results, counters, and cycle metrics to /IOTCONNECT. The golden-sample method needs no model or training, and an optional ROS 2 bridge maps ROS 2 topics into telemetry and cloud commands onto ROS 2 services.",
+      "category": "sample",
+      "status": "beta",
+      "release": null,
+      "languages": [
+        "Python"
+      ],
+      "features": [
+        "industrial",
+        "robotics",
+        "vision"
+      ],
+      "stars": 3,
+      "updated": "2026-11-20T18:44:15Z",
+      "image": null,
+      "dashboards": [],
+      "photos": [],
+      "models": [],
+      "described": true,
+      "hidden": false,
+      "id": "kria-kr260-machine-vision-inspection-cell",
+      "boards": [
+        {
+          "slug": "sk-kr260-g",
+          "vendor": "AMD",
+          "name": "Kria KR260 Robotics Starter Kit",
+          "maker": "AMD",
+          "partNumber": "SK-KR260-G",
+          "imageLocal": "assets/boards/SK-KR260-G.png"
+        }
+      ],
+      "board": {
+        "slug": "sk-kr260-g",
+        "vendor": "AMD",
+        "name": "Kria KR260 Robotics Starter Kit",
+        "maker": "AMD",
+        "partNumber": "SK-KR260-G",
+        "imageLocal": "assets/boards/SK-KR260-G.png"
+      },
+      "manufacturers": [
+        "AMD"
+      ],
+      "makers": [
+        "AMD"
+      ]
+    },
+    {
+      "repo": "iotc-python-lite-sdk-demos",
+      "url": "https://github.com/avnet-iotconnect/iotc-python-lite-sdk-demos/tree/main/amd-kria-kd240/motor-ai-demo",
+      "displayName": "Kria KD240 — Motor Control & AI Anomaly Detection",
+      "description": "Drives the Motor Accessory Pack BLDC motor through AMD's programmable-logic FOC Motor Control app while an on-device AI model learns the motor's healthy electrical signature and flags anomalies in real time. Speed, rotor position, phase currents, DC link voltage, and drive fault flags stream to /IOTCONNECT, and a ready-made dashboard drives the whole experience with preset speed, torque, and training buttons.",
+      "category": "sample",
+      "status": "beta",
+      "release": null,
+      "languages": [
+        "Python"
+      ],
+      "features": [
+        "anomaly-detection",
+        "edge-ai",
+        "industrial",
+        "motor-control"
+      ],
+      "stars": 3,
+      "updated": "2026-11-20T18:44:15Z",
+      "image": null,
+      "dashboards": [
+        "https://raw.githubusercontent.com/avnet-iotconnect/iotc-python-lite-sdk-demos/main/amd-kria-kd240/media/kd240-motor-ai-dashboard.png"
+      ],
+      "photos": [],
+      "models": [
+        {
+          "slug": "kria-motor-anomaly",
+          "name": "Robust Z-Score Motor Baseline (median/MAD)",
+          "task": "motor anomaly detection / condition monitoring",
+          "framework": "pure-Python on-device statistics",
+          "vendor": "Avnet (custom)",
+          "link": "https://github.com/avnet-iotconnect/iotc-python-lite-sdk-demos/tree/main/amd-kria-kd240/motor-ai-demo"
+        }
+      ],
+      "described": true,
+      "hidden": false,
+      "id": "kria-kd240-motor-control-ai-anomaly-detection",
+      "boards": [
+        {
+          "slug": "sk-kd240-g",
+          "vendor": "AMD",
+          "name": "Kria KD240 Drives Starter Kit",
+          "maker": "AMD",
+          "partNumber": "SK-KD240-G",
+          "imageLocal": "assets/boards/SK-KD240-G.png"
+        }
+      ],
+      "board": {
+        "slug": "sk-kd240-g",
+        "vendor": "AMD",
+        "name": "Kria KD240 Drives Starter Kit",
+        "maker": "AMD",
+        "partNumber": "SK-KD240-G",
+        "imageLocal": "assets/boards/SK-KD240-G.png"
+      },
+      "manufacturers": [
+        "AMD"
+      ],
+      "makers": [
+        "AMD"
       ]
     }
   ]

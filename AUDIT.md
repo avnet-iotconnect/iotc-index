@@ -1,6 +1,6 @@
 # /IOTCONNECT Index — Audit Report
 
-_Generated 2026-11-20T00:38:05Z_  ·  237 listings · 101 boards (91 in use) · 17 manufacturers · 243 resources
+_Generated 2026-11-30T15:00:45Z_  ·  242 listings · 103 boards (94 in use) · 17 manufacturers · 252 resources
 
 ## ⚠ Boards referenced but missing from the Boards sheet
 - none — every referenced board is defined.
@@ -10,7 +10,6 @@ _Generated 2026-11-20T00:38:05Z_  ·  237 listings · 101 boards (91 in use) · 
 
 ## Boards not used by any listing (orphans)
 - Intel · MXE-230 Series Fanless Embedded Computer (MXE-230)
-- AMD · Kria KV260 Vision AI Starter Kit (SK-KV260-G)
 - NVIDIA · AI System (Lite) Based on NVIDIA® Jetson Nano (MIC-710AIL)
 - Intel · UNO-148_V2 (UNO-148_V2)
 - STMicroelectronics · Arduino OPTA RS485 (AFX00001)
