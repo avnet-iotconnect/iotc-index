@@ -242,3 +242,12 @@ HAILO-8-M2,board,doc,Raspberry Pi 5 Demos Root,https://github.com/avnet-iotconne
 ABX00181,board,buy,Arduino VENTUNO Q — Arduino Store,https://store.arduino.cc/products/ventuno-q
 ABX00181,board,quickstart,Arduino VENTUNO Q — XArm Vision Demos (iotc-arduino-ventuno-q-robotic-arm),https://github.com/avnet-iotconnect/iotc-arduino-ventuno-q-robotic-arm#readme
 ABX00181,board,doc,Arduino VENTUNO Q — product page,https://www.arduino.cc/product-ventuno-q
+SK-KV260-G,board,buy,Buy SK-KV260-G on Newark,https://www.newark.com/amd/sk-kv260-g/vision-ai-startr-kit-arm-cortex/dp/26AM6575
+SK-KV260-G,board,quickstart,Python Lite SDK — Kria KV260 QuickStart,https://github.com/avnet-iotconnect/iotc-python-lite-sdk-demos/tree/main/amd-kria-kv260
+SK-KV260-G,board,doc,AMD Kria KV260 Vision AI Starter Kit,https://www.amd.com/en/products/system-on-modules/kria/k26/kv260-vision-starter-kit.html
+SK-KR260-G,board,buy,Buy SK-KR260-G on Newark,https://www.newark.com/amd/sk-kr260-g/starter-kit-robotics-mpsoc/dp/33AK7080
+SK-KR260-G,board,quickstart,Python Lite SDK — Kria KR260 QuickStart,https://github.com/avnet-iotconnect/iotc-python-lite-sdk-demos/tree/main/amd-kria-kr260
+SK-KR260-G,board,doc,AMD Kria KR260 Robotics Starter Kit,https://www.amd.com/en/products/system-on-modules/kria/k26/kr260-robotics-starter-kit.html
+SK-KD240-G,board,buy,Buy SK-KD240-G on Newark,https://www.newark.com/amd/sk-kd240-g/starter-kit-zynq-ultrascale-mpsoc/dp/83AK4855
+SK-KD240-G,board,quickstart,Python Lite SDK — Kria KD240 QuickStart,https://github.com/avnet-iotconnect/iotc-python-lite-sdk-demos/tree/main/amd-kria-kd240
+SK-KD240-G,board,doc,AMD Kria KD240 Drives Starter Kit,https://www.amd.com/en/products/system-on-modules/kria/k24/kd240-drives-starter-kit.html
