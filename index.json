@@ -1,6 +1,6 @@
 {
   "org": "avnet-iotconnect",
-  "generated": "2026-11-30T15:00:45Z",
+  "generated": "2026-12-07T20:29:27Z",
   "pagesUrl": "https://avnet-iotconnect.github.io/iotc-index/",
   "imageBase": "https://saleshosted.z13.web.core.windows.net/images/boards/",
   "imageLocalBase": "assets/boards/",
@@ -7051,8 +7051,8 @@
         "ble",
         "lora"
       ],
-      "stars": 0,
-      "updated": "2026-10-06T16:24:47Z",
+      "stars": 1,
+      "updated": "2026-12-03T19:35:12Z",
       "image": null,
       "dashboards": [
         "https://saleshosted.z13.web.core.windows.net/images/events/2024/ReInvent/IMG_2727.JPEG"
@@ -8896,7 +8896,7 @@
         "mcu"
       ],
       "stars": 0,
-      "updated": "2026-11-07T04:23:13Z",
+      "updated": "2026-06-01T00:00:00Z",
       "image": "assets/tech/arduino.svg",
       "dashboards": [
         "https://raw.githubusercontent.com/avnet-iotconnect/iotc-arduino-uno-q-app-lab/main/app-configs/air-quality-monitoring/aqm-dashboard.jpg",
@@ -13726,8 +13726,8 @@
         "vision",
         "vlm"
       ],
-      "stars": 0,
-      "updated": "2026-07-29T18:19:50Z",
+      "stars": 1,
+      "updated": "2026-12-01T16:22:34Z",
       "image": "https://raw.githubusercontent.com/avnet-iotconnect/iotc-nuc-vlm-demo/main/docs/images/viewer-7b.png",
       "dashboards": [
         "https://raw.githubusercontent.com/avnet-iotconnect/iotc-nuc-vlm-demo/main/docs/images/dashboard.png"
