@@ -251,3 +251,12 @@ SK-KR260-G,board,doc,AMD Kria KR260 Robotics Starter Kit,https://www.amd.com/en/
 SK-KD240-G,board,buy,Buy SK-KD240-G on Newark,https://www.newark.com/amd/sk-kd240-g/starter-kit-zynq-ultrascale-mpsoc/dp/83AK4855
 SK-KD240-G,board,quickstart,Python Lite SDK — Kria KD240 QuickStart,https://github.com/avnet-iotconnect/iotc-python-lite-sdk-demos/tree/main/amd-kria-kd240
 SK-KD240-G,board,doc,AMD Kria KD240 Drives Starter Kit,https://www.amd.com/en/products/system-on-modules/kria/k24/kd240-drives-starter-kit.html
+MTCAP3,board,buy,Buy MultiTech on Newark,https://www.newark.com/b/multitech
+MTCAP3,board,quickstart,LoRaWAN Gateway Onboarding Guide,https://github.com/avnet-iotconnect/iotc-lora-demos/blob/master/docs/iotc-gateway-onboard.md
+MTCDT,board,buy,Buy MultiTech on Newark,https://www.newark.com/b/multitech
+MTCDT,board,quickstart,LoRaWAN Gateway Onboarding Guide,https://github.com/avnet-iotconnect/iotc-lora-demos/blob/master/docs/iotc-gateway-onboard.md
+RG191,board,buy,Buy RG191 on Newark,https://www.newark.com/laird-technologies/rg191/gateway-915mhz-wifi-blu-eth/dp/43AC0282
+RG191,board,quickstart,LoRaWAN Gateway Onboarding Guide,https://github.com/avnet-iotconnect/iotc-lora-demos/blob/master/docs/iotc-gateway-onboard.md
+WISE-6610,board,buy,Buy WISE-6610 on Advantech,https://buy.advantech.com/Industrial-LoRaWAN-Gateway-w-915Hz-WISE-6610-NB/WISE-6610-NB/model-WISE-6610-NB.htm
+WISE-6610,board,quickstart,LoRaWAN Gateway Onboarding Guide,https://github.com/avnet-iotconnect/iotc-lora-demos/blob/master/docs/iotc-gateway-onboard.md
+WIRNET-ISTATION,board,quickstart,LoRaWAN Gateway Onboarding Guide,https://github.com/avnet-iotconnect/iotc-lora-demos/blob/master/docs/iotc-gateway-onboard.md

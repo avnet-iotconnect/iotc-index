@@ -102,3 +102,7 @@ Hailo / Microchip,Hailo-8 M.2 AI Acceleration Module (26 TOPS),HAILO-8-M2,,HAILO
 Arduino,Arduino VENTUNO Q,ABX00181,,ABX00181.jpg,https://store.arduino.cc/products/ventuno-q,no,no,"AI, Robotics, Linux, NPU",yes,Qualcomm
 AMD,Kria KR260 Robotics Starter Kit,SK-KR260-G,,SK-KR260-G.png,https://www.amd.com/en/products/system-on-modules/kria/k26/kr260-robotics-starter-kit.html,no,no,,yes,AMD
 AMD,Kria KD240 Drives Starter Kit,SK-KD240-G,,SK-KD240-G.png,https://www.amd.com/en/products/system-on-modules/kria/k24/kd240-drives-starter-kit.html,no,no,,yes,AMD
+MultiTech,MultiTech Conduit AP Access Point (MTCAP3),MTCAP3,,MTCAP3.png,https://multitech.com/all-products/cellular/cellular-gateways/conduit-ap/,no,no,"lora,lorawan,gateway",yes,Semtech
+MultiTech,MultiTech Conduit Programmable Gateway (MTCDT),MTCDT,,MTCDT.png,https://multitech.com/all-products/cellular/cellular-gateways/multitech-conduit/,no,no,"lora,lorawan,gateway",yes,Semtech
+Ezurio,Sentrius RG191 LoRaWAN Gateway,RG191,,RG191.png,https://www.ezurio.com/iot-devices/lorawan-iot-devices/sentrius-rg1xx-lorawan-gateway-wi-fi-ethernet-optional-lte-us-only,no,no,"lora,lorawan,gateway,wifi",yes,Semtech
+Advantech,WISE-6610 Industrial LoRaWAN Gateway,WISE-6610,,WISE-6610.png,https://buy.advantech.com/Industrial-LoRaWAN-Gateway-w-915Hz-WISE-6610-NB/WISE-6610-NB/model-WISE-6610-NB.htm,no,no,"lora,lorawan,gateway",yes,Semtech

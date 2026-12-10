@@ -1,6 +1,6 @@
 {
   "org": "avnet-iotconnect",
-  "generated": "2026-12-10T18:20:56Z",
+  "generated": "2026-12-10T18:44:59Z",
   "pagesUrl": "https://avnet-iotconnect.github.io/iotc-index/",
   "imageBase": "https://saleshosted.z13.web.core.windows.net/images/boards/",
   "imageLocalBase": "assets/boards/",
@@ -131,8 +131,8 @@
       "slug": "semtech",
       "logo": null,
       "info": null,
-      "boards": 1,
-      "listings": 1
+      "boards": 5,
+      "listings": 5
     },
     {
       "name": "TE Connectivity",
@@ -330,8 +330,10 @@
       "Asus",
       "Brainboxes",
       "Dell",
+      "Ezurio",
       "Hailo",
       "Kerlink",
+      "MultiTech",
       "Raspberry Pi",
       "Seeed Studio",
       "SparkFun",
@@ -348,11 +350,11 @@
       },
       {
         "tag": "sensors",
-        "count": 40
+        "count": 44
       },
       {
         "tag": "gateway",
-        "count": 35
+        "count": 39
       },
       {
         "tag": "zephyr",
@@ -419,6 +421,10 @@
         "count": 11
       },
       {
+        "tag": "lora",
+        "count": 11
+      },
+      {
         "tag": "webrtc",
         "count": 11
       },
@@ -440,10 +446,6 @@
       },
       {
         "tag": "gesture",
-        "count": 7
-      },
-      {
-        "tag": "lora",
         "count": 7
       },
       {
@@ -2177,6 +2179,68 @@
         "listings": 3
       },
       {
+        "slug": "mtcap3",
+        "vendor": "Semtech",
+        "name": "MultiTech Conduit AP Access Point (MTCAP3)",
+        "partNumber": "MTCAP3",
+        "image": null,
+        "imageLocal": "assets/boards/MTCAP3.png",
+        "link": "https://multitech.com/all-products/cellular/cellular-gateways/conduit-ap/",
+        "buy": "https://www.newark.com/b/multitech",
+        "qualifications": [],
+        "tags": [
+          "lora",
+          "lorawan",
+          "gateway"
+        ],
+        "resources": [
+          {
+            "kind": "buy",
+            "title": "Buy MultiTech on Newark",
+            "url": "https://www.newark.com/b/multitech"
+          },
+          {
+            "kind": "quickstart",
+            "title": "LoRaWAN Gateway Onboarding Guide",
+            "url": "https://github.com/avnet-iotconnect/iotc-lora-demos/blob/master/docs/iotc-gateway-onboard.md"
+          }
+        ],
+        "integrator": "MultiTech",
+        "maker": "MultiTech",
+        "listings": 1
+      },
+      {
+        "slug": "mtcdt",
+        "vendor": "Semtech",
+        "name": "MultiTech Conduit Programmable Gateway (MTCDT)",
+        "partNumber": "MTCDT",
+        "image": null,
+        "imageLocal": "assets/boards/MTCDT.png",
+        "link": "https://multitech.com/all-products/cellular/cellular-gateways/multitech-conduit/",
+        "buy": "https://www.newark.com/b/multitech",
+        "qualifications": [],
+        "tags": [
+          "lora",
+          "lorawan",
+          "gateway"
+        ],
+        "resources": [
+          {
+            "kind": "buy",
+            "title": "Buy MultiTech on Newark",
+            "url": "https://www.newark.com/b/multitech"
+          },
+          {
+            "kind": "quickstart",
+            "title": "LoRaWAN Gateway Onboarding Guide",
+            "url": "https://github.com/avnet-iotconnect/iotc-lora-demos/blob/master/docs/iotc-gateway-onboard.md"
+          }
+        ],
+        "integrator": "MultiTech",
+        "maker": "MultiTech",
+        "listings": 1
+      },
+      {
         "slug": "mxe-230",
         "vendor": "Intel",
         "name": "MXE-230 Series Fanless Embedded Computer",
@@ -3301,6 +3365,38 @@
         "listings": 2
       },
       {
+        "slug": "rg191",
+        "vendor": "Semtech",
+        "name": "Sentrius RG191 LoRaWAN Gateway",
+        "partNumber": "RG191",
+        "image": null,
+        "imageLocal": "assets/boards/RG191.png",
+        "link": "https://www.ezurio.com/iot-devices/lorawan-iot-devices/sentrius-rg1xx-lorawan-gateway-wi-fi-ethernet-optional-lte-us-only",
+        "buy": "https://www.newark.com/laird-technologies/rg191/gateway-915mhz-wifi-blu-eth/dp/43AC0282",
+        "qualifications": [],
+        "tags": [
+          "lora",
+          "lorawan",
+          "gateway",
+          "wifi"
+        ],
+        "resources": [
+          {
+            "kind": "buy",
+            "title": "Buy RG191 on Newark",
+            "url": "https://www.newark.com/laird-technologies/rg191/gateway-915mhz-wifi-blu-eth/dp/43AC0282"
+          },
+          {
+            "kind": "quickstart",
+            "title": "LoRaWAN Gateway Onboarding Guide",
+            "url": "https://github.com/avnet-iotconnect/iotc-lora-demos/blob/master/docs/iotc-gateway-onboard.md"
+          }
+        ],
+        "integrator": "Ezurio",
+        "maker": "Ezurio",
+        "listings": 1
+      },
+      {
         "slug": "som-6873",
         "vendor": "AMD",
         "name": "SOM-6873 AMD Ryzen Embedded 8000 COM Express Compact Type 6 Module",
@@ -3935,9 +4031,46 @@
           "lorawan",
           "gateway"
         ],
-        "resources": [],
+        "resources": [
+          {
+            "kind": "quickstart",
+            "title": "LoRaWAN Gateway Onboarding Guide",
+            "url": "https://github.com/avnet-iotconnect/iotc-lora-demos/blob/master/docs/iotc-gateway-onboard.md"
+          }
+        ],
         "integrator": "Kerlink",
         "maker": "Kerlink",
+        "listings": 1
+      },
+      {
+        "slug": "wise-6610",
+        "vendor": "Semtech",
+        "name": "WISE-6610 Industrial LoRaWAN Gateway",
+        "partNumber": "WISE-6610",
+        "image": null,
+        "imageLocal": "assets/boards/WISE-6610.png",
+        "link": "https://buy.advantech.com/Industrial-LoRaWAN-Gateway-w-915Hz-WISE-6610-NB/WISE-6610-NB/model-WISE-6610-NB.htm",
+        "buy": "https://buy.advantech.com/Industrial-LoRaWAN-Gateway-w-915Hz-WISE-6610-NB/WISE-6610-NB/model-WISE-6610-NB.htm",
+        "qualifications": [],
+        "tags": [
+          "lora",
+          "lorawan",
+          "gateway"
+        ],
+        "resources": [
+          {
+            "kind": "buy",
+            "title": "Buy WISE-6610 on Advantech",
+            "url": "https://buy.advantech.com/Industrial-LoRaWAN-Gateway-w-915Hz-WISE-6610-NB/WISE-6610-NB/model-WISE-6610-NB.htm"
+          },
+          {
+            "kind": "quickstart",
+            "title": "LoRaWAN Gateway Onboarding Guide",
+            "url": "https://github.com/avnet-iotconnect/iotc-lora-demos/blob/master/docs/iotc-gateway-onboard.md"
+          }
+        ],
+        "integrator": "Advantech",
+        "maker": "Advantech",
         "listings": 1
       },
       {
@@ -4035,14 +4168,14 @@
     ]
   },
   "counts": {
-    "total": 244,
+    "total": 248,
     "manufacturers": 17,
-    "boards": 103,
+    "boards": 107,
     "sdks": 28,
     "tools": 6,
-    "examples": 210,
+    "examples": 214,
     "models": 26,
-    "guides": 95,
+    "guides": 100,
     "demos": 13,
     "partners": 9
   },
@@ -6020,6 +6153,242 @@
       ],
       "makers": [
         "Kerlink"
+      ]
+    },
+    {
+      "repo": "iotc-lora-demos",
+      "url": "https://github.com/avnet-iotconnect/iotc-lora-demos",
+      "displayName": "LoRaWAN Sensor Monitoring",
+      "description": "Onboard Renesas RA boards (FPB-RA0E1, FPB-RA0E2, FPB-RA2E1, EK-RA2L1) as LoRaWAN end-nodes that stream HS3001 temperature/humidity and sensor data to /IOTCONNECT. Precompiled demos pair each board with a Semtech SX1261/SX1262 LoRa shield and deliver telemetry through a Kerlink Wirnet LoRaWAN gateway running ChirpStack.",
+      "category": "sample",
+      "status": "beta",
+      "release": null,
+      "languages": [
+        "C"
+      ],
+      "features": [
+        "gateway",
+        "lora",
+        "sensors"
+      ],
+      "stars": 0,
+      "updated": "2025-05-09T17:10:06Z",
+      "image": "https://saleshosted.z13.web.core.windows.net/images/boards/ren-wireless-placard.JPG",
+      "dashboards": [
+        "https://saleshosted.z13.web.core.windows.net/dashboard/avt-awspoc/aws-ggl-dash1.PNG"
+      ],
+      "photos": [
+        "https://raw.githubusercontent.com/avnet-iotconnect/iotc-lora-demos/master/img/IoTC-LoRa-eco.JPG",
+        "https://saleshosted.z13.web.core.windows.net/images/demos/lorawan.png",
+        "https://raw.githubusercontent.com/avnet-iotconnect/iotc-lora-demos/master/img/ra0e2-setup.jpg",
+        "https://raw.githubusercontent.com/avnet-iotconnect/iotc-lora-demos/master/img/ra2l1-setup.jpg"
+      ],
+      "models": [],
+      "described": true,
+      "hidden": false,
+      "id": "lorawan-sensor-monitoring::mtcap3",
+      "boards": [
+        {
+          "slug": "mtcap3",
+          "vendor": "Semtech",
+          "name": "MultiTech Conduit AP Access Point (MTCAP3)",
+          "maker": "MultiTech",
+          "integrator": "MultiTech",
+          "partNumber": "MTCAP3",
+          "imageLocal": "assets/boards/MTCAP3.png"
+        }
+      ],
+      "board": {
+        "slug": "mtcap3",
+        "vendor": "Semtech",
+        "name": "MultiTech Conduit AP Access Point (MTCAP3)",
+        "maker": "MultiTech",
+        "integrator": "MultiTech",
+        "partNumber": "MTCAP3",
+        "imageLocal": "assets/boards/MTCAP3.png"
+      },
+      "manufacturers": [
+        "Semtech"
+      ],
+      "makers": [
+        "MultiTech"
+      ]
+    },
+    {
+      "repo": "iotc-lora-demos",
+      "url": "https://github.com/avnet-iotconnect/iotc-lora-demos",
+      "displayName": "LoRaWAN Sensor Monitoring",
+      "description": "Onboard Renesas RA boards (FPB-RA0E1, FPB-RA0E2, FPB-RA2E1, EK-RA2L1) as LoRaWAN end-nodes that stream HS3001 temperature/humidity and sensor data to /IOTCONNECT. Precompiled demos pair each board with a Semtech SX1261/SX1262 LoRa shield and deliver telemetry through a Kerlink Wirnet LoRaWAN gateway running ChirpStack.",
+      "category": "sample",
+      "status": "beta",
+      "release": null,
+      "languages": [
+        "C"
+      ],
+      "features": [
+        "gateway",
+        "lora",
+        "sensors"
+      ],
+      "stars": 0,
+      "updated": "2025-05-09T17:10:06Z",
+      "image": "https://saleshosted.z13.web.core.windows.net/images/boards/ren-wireless-placard.JPG",
+      "dashboards": [
+        "https://saleshosted.z13.web.core.windows.net/dashboard/avt-awspoc/aws-ggl-dash1.PNG"
+      ],
+      "photos": [
+        "https://raw.githubusercontent.com/avnet-iotconnect/iotc-lora-demos/master/img/IoTC-LoRa-eco.JPG",
+        "https://saleshosted.z13.web.core.windows.net/images/demos/lorawan.png",
+        "https://raw.githubusercontent.com/avnet-iotconnect/iotc-lora-demos/master/img/ra0e2-setup.jpg",
+        "https://raw.githubusercontent.com/avnet-iotconnect/iotc-lora-demos/master/img/ra2l1-setup.jpg"
+      ],
+      "models": [],
+      "described": true,
+      "hidden": false,
+      "id": "lorawan-sensor-monitoring::mtcdt",
+      "boards": [
+        {
+          "slug": "mtcdt",
+          "vendor": "Semtech",
+          "name": "MultiTech Conduit Programmable Gateway (MTCDT)",
+          "maker": "MultiTech",
+          "integrator": "MultiTech",
+          "partNumber": "MTCDT",
+          "imageLocal": "assets/boards/MTCDT.png"
+        }
+      ],
+      "board": {
+        "slug": "mtcdt",
+        "vendor": "Semtech",
+        "name": "MultiTech Conduit Programmable Gateway (MTCDT)",
+        "maker": "MultiTech",
+        "integrator": "MultiTech",
+        "partNumber": "MTCDT",
+        "imageLocal": "assets/boards/MTCDT.png"
+      },
+      "manufacturers": [
+        "Semtech"
+      ],
+      "makers": [
+        "MultiTech"
+      ]
+    },
+    {
+      "repo": "iotc-lora-demos",
+      "url": "https://github.com/avnet-iotconnect/iotc-lora-demos",
+      "displayName": "LoRaWAN Sensor Monitoring",
+      "description": "Onboard Renesas RA boards (FPB-RA0E1, FPB-RA0E2, FPB-RA2E1, EK-RA2L1) as LoRaWAN end-nodes that stream HS3001 temperature/humidity and sensor data to /IOTCONNECT. Precompiled demos pair each board with a Semtech SX1261/SX1262 LoRa shield and deliver telemetry through a Kerlink Wirnet LoRaWAN gateway running ChirpStack.",
+      "category": "sample",
+      "status": "beta",
+      "release": null,
+      "languages": [
+        "C"
+      ],
+      "features": [
+        "gateway",
+        "lora",
+        "sensors"
+      ],
+      "stars": 0,
+      "updated": "2025-05-09T17:10:06Z",
+      "image": "https://saleshosted.z13.web.core.windows.net/images/boards/ren-wireless-placard.JPG",
+      "dashboards": [
+        "https://saleshosted.z13.web.core.windows.net/dashboard/avt-awspoc/aws-ggl-dash1.PNG"
+      ],
+      "photos": [
+        "https://raw.githubusercontent.com/avnet-iotconnect/iotc-lora-demos/master/img/IoTC-LoRa-eco.JPG",
+        "https://saleshosted.z13.web.core.windows.net/images/demos/lorawan.png",
+        "https://raw.githubusercontent.com/avnet-iotconnect/iotc-lora-demos/master/img/ra0e2-setup.jpg",
+        "https://raw.githubusercontent.com/avnet-iotconnect/iotc-lora-demos/master/img/ra2l1-setup.jpg"
+      ],
+      "models": [],
+      "described": true,
+      "hidden": false,
+      "id": "lorawan-sensor-monitoring::rg191",
+      "boards": [
+        {
+          "slug": "rg191",
+          "vendor": "Semtech",
+          "name": "Sentrius RG191 LoRaWAN Gateway",
+          "maker": "Ezurio",
+          "integrator": "Ezurio",
+          "partNumber": "RG191",
+          "imageLocal": "assets/boards/RG191.png"
+        }
+      ],
+      "board": {
+        "slug": "rg191",
+        "vendor": "Semtech",
+        "name": "Sentrius RG191 LoRaWAN Gateway",
+        "maker": "Ezurio",
+        "integrator": "Ezurio",
+        "partNumber": "RG191",
+        "imageLocal": "assets/boards/RG191.png"
+      },
+      "manufacturers": [
+        "Semtech"
+      ],
+      "makers": [
+        "Ezurio"
+      ]
+    },
+    {
+      "repo": "iotc-lora-demos",
+      "url": "https://github.com/avnet-iotconnect/iotc-lora-demos",
+      "displayName": "LoRaWAN Sensor Monitoring",
+      "description": "Onboard Renesas RA boards (FPB-RA0E1, FPB-RA0E2, FPB-RA2E1, EK-RA2L1) as LoRaWAN end-nodes that stream HS3001 temperature/humidity and sensor data to /IOTCONNECT. Precompiled demos pair each board with a Semtech SX1261/SX1262 LoRa shield and deliver telemetry through a Kerlink Wirnet LoRaWAN gateway running ChirpStack.",
+      "category": "sample",
+      "status": "beta",
+      "release": null,
+      "languages": [
+        "C"
+      ],
+      "features": [
+        "gateway",
+        "lora",
+        "sensors"
+      ],
+      "stars": 0,
+      "updated": "2025-05-09T17:10:06Z",
+      "image": "https://saleshosted.z13.web.core.windows.net/images/boards/ren-wireless-placard.JPG",
+      "dashboards": [
+        "https://saleshosted.z13.web.core.windows.net/dashboard/avt-awspoc/aws-ggl-dash1.PNG"
+      ],
+      "photos": [
+        "https://raw.githubusercontent.com/avnet-iotconnect/iotc-lora-demos/master/img/IoTC-LoRa-eco.JPG",
+        "https://saleshosted.z13.web.core.windows.net/images/demos/lorawan.png",
+        "https://raw.githubusercontent.com/avnet-iotconnect/iotc-lora-demos/master/img/ra0e2-setup.jpg",
+        "https://raw.githubusercontent.com/avnet-iotconnect/iotc-lora-demos/master/img/ra2l1-setup.jpg"
+      ],
+      "models": [],
+      "described": true,
+      "hidden": false,
+      "id": "lorawan-sensor-monitoring::wise-6610",
+      "boards": [
+        {
+          "slug": "wise-6610",
+          "vendor": "Semtech",
+          "name": "WISE-6610 Industrial LoRaWAN Gateway",
+          "maker": "Advantech",
+          "integrator": "Advantech",
+          "partNumber": "WISE-6610",
+          "imageLocal": "assets/boards/WISE-6610.png"
+        }
+      ],
+      "board": {
+        "slug": "wise-6610",
+        "vendor": "Semtech",
+        "name": "WISE-6610 Industrial LoRaWAN Gateway",
+        "maker": "Advantech",
+        "integrator": "Advantech",
+        "partNumber": "WISE-6610",
+        "imageLocal": "assets/boards/WISE-6610.png"
+      },
+      "manufacturers": [
+        "Semtech"
+      ],
+      "makers": [
+        "Advantech"
       ]
     },
     {
