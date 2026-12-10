@@ -50,6 +50,11 @@ the CSVs in [`data/`](data/).
 - **Descriptions:** 2–4 sentences, marketing-grade, say what it does and what's special
   (sealed keys, NPU, verified hardware). Match neighbors' tone.
 - **Status:** blank → `beta`. Use `experimental` for phase-1/WIP entries; or hold the row until demo-ready.
+- **Resource `Kind` values:** `buy` `quickstart` `developer` `demo` `webinar` `video` `blog` `doc` `info` `sensor`.
+  The first `buy` becomes the board's Buy button (extra `buy` rows are hidden). `sensor` = one row per
+  orderable product under a sensor-family pseudo-board ("📡 Sensor models" drawer group) — put part number,
+  measures and band in the Title (board search indexes resource titles), URL = Avnet → Newark → supplier.
+  Precedent: the LoRaWAN sensor families (`migration/add_lora_sensor_resources.py`).
 - **Imagery:** `Dashboards` / `Photos` are pipe-`|`-separated URLs; first Dashboards image leads the tile.
   Verify every URL returns 200. GitHub-hosted images: use `raw.githubusercontent.com/...` (not `/blob/`) URLs.
   No good image? Leave blank — tile imagery is also curated later with the iotc-index-curator app.

@@ -275,3 +275,166 @@ EZURIO-RS1XX,board,doc,Avnet/Newark LoRaWAN Sensor List (CSV),https://github.com
 SEEED-SENSECAP,board,buy,Buy on Seeed Studio,https://www.seeedstudio.com/SenseCAP-S2103-LoRaWAN-CO2-Temperature-and-Humidity-Sensor-p-5356.html
 SEEED-SENSECAP,board,quickstart,LoRaWAN Device Onboarding Guide,https://github.com/avnet-iotconnect/iotc-lora-demos/blob/master/docs/iotc-lora-device-onboard.md
 SEEED-SENSECAP,board,doc,Avnet/Newark LoRaWAN Sensor List (CSV),https://github.com/avnet-iotconnect/iotc-lora-demos/blob/master/docs/lora-sensors-avnet-newark.csv
+OTHER-LORA-SENSORS,board,quickstart,LoRaWAN Device Onboarding Guide,https://github.com/avnet-iotconnect/iotc-lora-demos/blob/master/docs/iotc-lora-device-onboard.md
+OTHER-LORA-SENSORS,board,doc,Avnet/Newark LoRaWAN Sensor List (CSV),https://github.com/avnet-iotconnect/iotc-lora-demos/blob/master/docs/lora-sensors-avnet-newark.csv
+TE-LORA-SENSORS,board,sensor,"8911N-NX-A (20023687-80) — Vibration (1-axis) + temperature, US915",https://www.avnet.com/americas/product/te-connectivity/20023687-80/evolve-65905190/
+TE-LORA-SENSORS,board,sensor,"8911N-EX-A (hazardous area) (20025127-80) — Vibration (1-axis) + temperature, US915",https://www.avnet.com/americas/product/te-connectivity/20025127-80/evolve-65905216/
+TE-LORA-SENSORS,board,sensor,"8911N-NX-E (20023687-90) — Vibration (1-axis) + temperature, EU868",https://www.avnet.com/americas/product/te-connectivity/20023687-90/evolve-65905193/
+TE-LORA-SENSORS,board,sensor,"8911N-EX-E (hazardous area) (20025127-90) — Vibration (1-axis) + temperature, EU868",https://www.avnet.com/americas/product/te-connectivity/20025127-90/evolve-65905220/
+TE-LORA-SENSORS,board,sensor,"8931N-NX-A (20023689-80) — Vibration (3-axis) + temperature, US915",https://www.avnet.com/americas/product/te-connectivity/20023689-80/evolve-65905196/
+TE-LORA-SENSORS,board,sensor,"8931N-EX-A (hazardous area) (20025129-80) — Vibration (3-axis) + temperature, US915",https://www.avnet.com/americas/product/te-connectivity/20025129-80/evolve-65905224/
+TE-LORA-SENSORS,board,sensor,"8931N-NX-E (20023689-90) — Vibration (3-axis) + temperature, EU868",https://www.avnet.com/americas/product/te-connectivity/20023689-90/evolve-65905199/
+TE-LORA-SENSORS,board,sensor,"8931N-EX-E (hazardous area) (20025129-90) — Vibration (3-axis) + temperature, EU868",https://www.avnet.com/americas/product/te-connectivity/20025129-90/evolve-65905228/
+TE-LORA-SENSORS,board,sensor,"8911N-NX-A + extra mounting kit (20023687-20) — Vibration (1-axis) + temperature, US915",https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=8911N&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt=CAT-WVS0001
+TE-LORA-SENSORS,board,sensor,"8911N-NX-E + extra mounting kit (20023687-30) — Vibration (1-axis) + temperature, EU868",https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=8911N&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt=CAT-WVS0001
+TE-LORA-SENSORS,board,sensor,"8911N-EX-A + extra mounting kit (20025127-20) — Vibration (1-axis) + temperature, US915",https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=8911N&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt=CAT-WVS0001
+TE-LORA-SENSORS,board,sensor,"8911N-EX-E + extra mounting kit (20025127-30) — Vibration (1-axis) + temperature, EU868",https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=8911N&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt=CAT-WVS0001
+TE-LORA-SENSORS,board,sensor,"8931N-NX-A + extra mounting kit (20023689-20) — Vibration (3-axis) + temperature, US915",https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=8931N&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt=CAT-WVS0001
+TE-LORA-SENSORS,board,sensor,"8931N-NX-E + extra mounting kit (20023689-30) — Vibration (3-axis) + temperature, EU868",https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=8931N&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt=CAT-WVS0001
+TE-LORA-SENSORS,board,sensor,"8931N-EX-A + extra mounting kit (20025129-20) — Vibration (3-axis) + temperature, US915",https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=8931N&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt=CAT-WVS0001
+TE-LORA-SENSORS,board,sensor,"8931N-EX-E + extra mounting kit (20025129-30) — Vibration (3-axis) + temperature, EU868",https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=8931N&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt=CAT-WVS0001
+TE-LORA-SENSORS,board,sensor,"6911N-EX-A-B5 (20031059-40) — Absolute pressure 2 bar, NPT, US915",https://www.avnet.com/americas/product/te-connectivity/20031059-40/evolve-274048103/
+TE-LORA-SENSORS,board,sensor,"6911N-NX-A-B5 (20031060-40) — Absolute pressure 2 bar, NPT, US915",https://www.avnet.com/americas/product/te-connectivity/20031060-40/evolve-274048104/
+TE-LORA-SENSORS,board,sensor,"6911N-EX-A-C5 (20023435-45) — Absolute pressure 7 bar, NPT, US915",https://www.avnet.com/americas/product/te-connectivity/20023435-45/evolve-66600762/
+TE-LORA-SENSORS,board,sensor,"6911N-NX-A-C5 (20029310-42) — Absolute pressure 7 bar, NPT, US915",https://www.avnet.com/americas/product/te-connectivity/20029310-42/evolve-66884261/
+TE-LORA-SENSORS,board,sensor,"6921N-EX-A-C5 (20029310-44) — Compound pressure 7 bar, NPT, US915",https://www.avnet.com/americas/product/te-connectivity/20029310-44/evolve-118488428/
+TE-LORA-SENSORS,board,sensor,"6911N-EX-A-E5 (20023435-42) — Absolute pressure 20 bar, NPT, US915",https://www.avnet.com/americas/product/te-connectivity/20023435-42/evolve-66600759/
+TE-LORA-SENSORS,board,sensor,"6911N-NX-A-E5 (20023435-48) — Absolute pressure 20 bar, NPT, US915",https://www.avnet.com/americas/product/te-connectivity/20023435-48/evolve-66884265/
+TE-LORA-SENSORS,board,sensor,"6921N-EX-A-E5 (20029310-43) — Compound pressure 20 bar, NPT, US915",https://www.avnet.com/americas/product/te-connectivity/20029310-43/evolve-118488427/
+TE-LORA-SENSORS,board,sensor,"6911N-EX-A-F5 (20023435-43) — Absolute pressure 35 bar, NPT, US915",https://www.avnet.com/americas/product/te-connectivity/20023435-43/evolve-66600760/
+TE-LORA-SENSORS,board,sensor,"6911N-NX-A-F5 (20023435-49) — Absolute pressure 35 bar, NPT, US915",https://www.avnet.com/americas/product/te-connectivity/20023435-49/evolve-66884268/
+TE-LORA-SENSORS,board,sensor,"6911N-EX-A-G5 (20031068-40) — Absolute pressure 200 bar, NPT, US915",https://www.avnet.com/americas/product/te-connectivity/20031068-40/evolve-118495437/
+TE-LORA-SENSORS,board,sensor,"6911N-NX-A-G5 (20031067-40) — Absolute pressure 200 bar, NPT, US915",https://www.avnet.com/americas/product/te-connectivity/20031067-40/evolve-274043592/
+TE-LORA-SENSORS,board,sensor,"6911N-EX-A-H5 (20023435-44) — Absolute pressure 350 bar, NPT, US915",https://www.avnet.com/americas/product/te-connectivity/20023435-44/evolve-66600761/
+TE-LORA-SENSORS,board,sensor,"6911N-NX-A-H5 (20029310-41) — Absolute pressure 350 bar, NPT, US915",https://www.avnet.com/americas/product/te-connectivity/20029310-41/evolve-118495435/
+TE-LORA-SENSORS,board,sensor,"6911N-NX-A-H2 (20030511-40) — Absolute pressure 350 bar, BSPP, US915",https://www.te.com/en/product-20030511-40.html
+TE-LORA-SENSORS,board,sensor,"6911N-EX-E-B5 (20031057-50) — Absolute pressure 2 bar, NPT, EU868",https://www.te.com/en/product-20031057-50.html
+TE-LORA-SENSORS,board,sensor,"6911N-NX-E-B5 (20031058-50) — Absolute pressure 2 bar, NPT, EU868",https://www.avnet.com/americas/product/te-connectivity/20031058-50/evolve-274048102/
+TE-LORA-SENSORS,board,sensor,"6911N-EX-E-E5 (20023435-52) — Absolute pressure 20 bar, NPT, EU868",https://www.avnet.com/americas/product/te-connectivity/20023435-52/evolve-66600764/
+TE-LORA-SENSORS,board,sensor,"6911N-EX-E-E2 (20023435-50) — Absolute pressure 20 bar, BSPP, EU868",https://www.avnet.com/americas/product/te-connectivity/20023435-50/evolve-66600763/
+TE-LORA-SENSORS,board,sensor,"6911N-NX-E-E2 (20023435-56) — Absolute pressure 20 bar, BSPP, EU868",https://www.te.com/en/product-20023435-56.html
+TE-LORA-SENSORS,board,sensor,"6911N-EX-E-F5 (20030522-50) — Absolute pressure 35 bar, NPT, EU868",https://www.avnet.com/americas/product/te-connectivity/20030522-50/evolve-118495436/
+TE-LORA-SENSORS,board,sensor,"6911N-EX-E-G5 (20031070-50) — Absolute pressure 200 bar, NPT, EU868",https://www.avnet.com/americas/product/te-connectivity/20031070-50/evolve-274048110/
+TE-LORA-SENSORS,board,sensor,"6911N-NX-E-G5 (20031069-50) — Absolute pressure 200 bar, NPT, EU868",https://www.avnet.com/americas/product/te-connectivity/20031069-50/evolve-274048109/
+TE-LORA-SENSORS,board,sensor,"6911N-EX-E-H5 (20029310-50) — Absolute pressure 350 bar, NPT, EU868",https://www.avnet.com/americas/product/te-connectivity/20029310-50/evolve-66884276/
+TE-LORA-SENSORS,board,sensor,"6911N-EX-E-H2 (20023435-51) — Absolute pressure 350 bar, BSPP, EU868",https://www.avnet.com/americas/product/te-connectivity/20023435-51/evolve-66630781/
+TE-LORA-SENSORS,board,sensor,"6911N-NX-E-H2 (20023435-57) — Absolute pressure 350 bar, BSPP, EU868",https://www.avnet.com/americas/product/te-connectivity/20023435-57/evolve-66884271/
+TE-LORA-SENSORS,board,sensor,"6921N-EX-E-H2 (20029310-51) — Compound pressure 350 bar, BSPP, EU868",https://www.avnet.com/americas/product/te-connectivity/20029310-51/evolve-118488429/
+TE-LORA-SENSORS,board,sensor,"5911N-NX, 915 MHz, M16 (20029246-40) — Relative humidity 0-100% + temperature, US915",https://www.avnet.com/americas/product/te-connectivity/20029246-40/evolve-274048097/
+TE-LORA-SENSORS,board,sensor,"5911N-EX, 915 MHz, M16 (hazardous area) (20029493-40) — Relative humidity 0-100% + temperature, US915",https://www.avnet.com/americas/product/te-connectivity/20029493-40/evolve-274048100/
+TE-LORA-SENSORS,board,sensor,"5911N-NX-E-A1 (20029245-50) — Relative humidity 0-100% + temperature, EU868",https://www.avnet.com/americas/product/te-connectivity/20029245-50/evolve-274048096/
+TE-LORA-SENSORS,board,sensor,"5911N-EX-E-A1 (hazardous area) (20027957-50) — Relative humidity 0-100% + temperature, EU868",https://www.avnet.com/americas/product/te-connectivity/20027957-50/evolve-274048095/
+TE-LORA-SENSORS,board,sensor,"8911 (legacy, pre-N series) (8911-A) — Vibration (1-axis), US915 [legacy]",https://www.newark.com/te-connectivity/8911-a/wireless-accelerometer-1-axe-stud/dp/64AH9919
+TE-LORA-SENSORS,board,sensor,"8911 (legacy, pre-N series) (8911-E) — Vibration (1-axis), EU868 [legacy]",https://canada.newark.com/te-connectivity-sensors/8911-e/wireless-accelerometer-1-axe-stud/dp/64AH9920
+MULTITECH-RBS,board,sensor,"RBS3010NA01BN00 — Door/window open-close (301 indoor, US915)",https://multitech.com/product/lorawan-door-window-sensorus-canada/
+MULTITECH-RBS,board,sensor,"RBS3010NA03BN00 — Dry contact (301 indoor, US915)",https://multitech.com/product/lorawan-dry-contact-sensorus-canada/
+MULTITECH-RBS,board,sensor,"RBS3010NA05BN00 — Temperature, external probe (301 indoor, US915)",https://multitech.com/product/lorawan-external-probe-temperature-sensorus-canada/
+MULTITECH-RBS,board,sensor,"RBS3010NA08BN00 — Movement (accelerometer) (301 indoor, US915)",https://www.avnet.com/americas/product/multi-tech-systems/rbs3010na08bn00/evolve-114997021
+MULTITECH-RBS,board,sensor,"RBS3010NA09BN00 — Tilt, low precision (301 indoor, US915)",https://multitech.com/product/lorawan-tilt-sensor-low-precisionus-canada/
+MULTITECH-RBS,board,sensor,"RBS3010NA0ABN00 — Water leak, probe (301 indoor, US915)",https://www.avnet.com/americas/product/multi-tech-systems/rbs3010na0abn00/evolve-114997022
+MULTITECH-RBS,board,sensor,"RBS3010NA0ABN08 — Water leak, 1 m rope (301 indoor, US915)",https://multitech.com/product/lorawan-wireless-leak-detection-sensor-with-1-meter-water-ropeus-canada/
+MULTITECH-RBS,board,sensor,"RBS3010NA0ABN0B — Water leak, 5 m rope (301 indoor, US915)",https://www.avnet.com/americas/product/multi-tech-systems/rbs3010na0abn0b/evolve-114997042
+MULTITECH-RBS,board,sensor,"RBS3010NA0ABN09 — Water leak, 10 m rope (301 indoor, US915)",https://www.avnet.com/americas/product/multi-tech-systems/rbs3010na0abn09/evolve-114997013
+MULTITECH-RBS,board,sensor,"RBS3010NA0EBN00 — Air temperature + humidity (301 indoor, US915)",https://multitech.com/product/lorawan-probeless-temperature-humidity-sensor-for-indoor-use-us-canada/
+MULTITECH-RBS,board,sensor,"RBS3010NA0EBT0A — Temperature + humidity (ATH-TS variant) (301 indoor, US915)",https://multitech.com/s000826-lorawan-wireless-sensors-user-guide/
+MULTITECH-RBS,board,sensor,"RBS3010NA19BN00 — Temperature, probeless (301 indoor, US915)",https://multitech.com/product/lorawan-probeless-temperature-sensor-for-indoor-use-us-canada/
+MULTITECH-RBS,board,sensor,"RBS3010NA22BN00 — Temperature + humidity + leak probe (301 indoor, US915)",https://multitech.com/product/lorawan-wireless-multi-sensors-rbs3010na22bn00/
+MULTITECH-RBS,board,sensor,"RBS3010NA22BN08 — Temperature + humidity + 1 m water rope (301 indoor, US915)",https://multitech.com/product/lorawan-wireless-multi-sensors-rbs3010na22bn08/
+MULTITECH-RBS,board,sensor,"RBS3010NA27BN00 — Door/window + temperature + humidity (301 indoor, US915)",https://multitech.com/product/lorawan-door-window-sensor-with-air-temperature-humidityus-canada/
+MULTITECH-RBS,board,sensor,"RBS301+NA03BN00 — Dry contact (301+ indoor, US915)",https://multitech.com/product/lorawan-301-dry-contact-sensorus-canada/
+MULTITECH-RBS,board,sensor,"RBS301+NA05BN00 — Temperature, external probe (301+ indoor, US915)",https://multitech.com/product/lorawan-301-external-probe-temperature-sensorus-canada/
+MULTITECH-RBS,board,sensor,"RBS301+NA19BN00 — Temperature, probeless (301+ indoor, US915)",https://multitech.com/product/lorawan-301-probeless-temperature-sensor-for-indoor-use-us-canada/
+MULTITECH-RBS,board,sensor,"RBS301+NA0ABN00 — Water detect, probe (301+ indoor, US915)",https://multitech.com/product/lorawan-301-wireless-water-detect-sensor-with-probeus-canada/
+MULTITECH-RBS,board,sensor,"RBS301+NA0ABN08 — Water detect, 1 m rope (301+ indoor, US915)",https://multitech.com/product/lorawan-301-wireless-water-detect-sensor-with-1-meter-water-ropeus-canada/
+MULTITECH-RBS,board,sensor,"RBS301+NA28BN00 — Pulse counter (water meters) (301+ indoor, US915)",https://multitech.com/product/lorawan-pulse-counter-sensorus-ca/
+MULTITECH-RBS,board,sensor,"RBS304-1-US — Push button (304, US915)",https://www.avnet.com/americas/product/multi-tech-systems/rbs304-1-us/evolve-114997061/
+MULTITECH-RBS,board,sensor,"RBS306-CON-US — Dry contact (306 outdoor/industrial, US915)",https://www.avnet.com/americas/product/multi-tech-systems/rbs306-con-us/evolve-114997017/
+MULTITECH-RBS,board,sensor,"RBS306-ABM-US — Movement (accelerometer) (306 outdoor/industrial, US915)",https://www.avnet.com/americas/product/multi-tech-systems/rbs306-abm-us/evolve-114997027
+MULTITECH-RBS,board,sensor,"RBS306-TILT-HP-US — Tilt, high precision (306 outdoor/industrial, US915)",https://multitech.com/product/lorawan-high-precision-tilt-sensor-for-outdoor-industrial-use-north-america/
+MULTITECH-RBS,board,sensor,"RBS306-TEMP-EXT-US — Temperature, external probe (306 outdoor/industrial, US915)",https://multitech.com/product/lorawan-external-probe-temperature-sensor-for-outdoor-industrial-use-us/
+MULTITECH-RBS,board,sensor,"RBS306-TEMP-TC-US — Thermocouple temperature (306 outdoor/industrial, US915)",https://multitech.com/product/lorawan-thermocouple-temperature-sensor-for-outdoor-industrial-use-us/
+MULTITECH-RBS,board,sensor,"RBS306-ATH-EXT-US — Air temperature + humidity, external probe (306 outdoor/industrial, US915)",https://multitech.com/product/lorawan-external-probe-air-temp-and-humidity-sensor-for-outdoor-industrial-use-us/
+MULTITECH-RBS,board,sensor,"RBS306-WR1M-US — Water rope, 1 m (306 outdoor/industrial, US915)",https://multitech.com/product/lorawan-water-detect-with-1-meter-rope-sensor-for-outdoor-industrial-use-us/
+MULTITECH-RBS,board,sensor,"RBS306-WR10M-US — Water rope, 10 m (306 outdoor/industrial, US915)",https://multitech.com/s000826-lorawan-wireless-sensors-user-guide/
+MULTITECH-RBS,board,sensor,"RBS306-WAT-US — Water leak, probe (306 outdoor/industrial, US915)",https://multitech.com/s000826-lorawan-wireless-sensors-user-guide/
+MULTITECH-RBS,board,sensor,"RBS306-US10M-US — Ultrasonic level, 10 m (306 outdoor/industrial, US915)",https://www.avnet.com/americas/product/multi-tech-systems/rbs306-us10m-us/evolve-114997045
+MULTITECH-RBS,board,sensor,"RBS306-420MA-US — 4-20 mA current loop (306 outdoor/industrial, US915)",https://multitech.com/product/lorawan-4-20ma-current-loop-sensor-bridge-for-outdoor-industrial-use-north-america/
+MULTITECH-RBS,board,sensor,"RBS306-VM30-US — Voltage, 0-30 V (306 outdoor/industrial, US915)",https://multitech.com/product/lorawan-vm30-voltage-sensor-for-outdoor-industrial-use-north-america/
+MULTITECH-RBS,board,sensor,"RBS306-VM30-SP-US — Voltage (VM30-SP variant) (306 outdoor/industrial, US915)",https://multitech.com/s000826-lorawan-wireless-sensors-user-guide/
+MULTITECH-RBS,board,sensor,"MTCT300-NA-1 — AC current + amp-hours, 300 A (1-pack) (CT300, US915)",https://multitech.com/product/300a-current-transformer-mtct300-na-1/
+MULTITECH-RBS,board,sensor,"MTCT300-NA-10 — AC current + amp-hours, 300 A (10-pack) (CT300, US915)",https://multitech.com/product/300a-current-transformer-mtct300-na-10/
+ADVANTECH-LORA-SENSORS,board,sensor,"WISE-2410-NB — Vibration (3-axis) + temperature (WISE-2000, US915)",https://www.newark.com/advantech/wise-2410-nb/sensor/dp/59AJ7844
+ADVANTECH-LORA-SENSORS,board,sensor,"WISE-2410X-E21NA — Vibration + temperature (WISE-2000 (explosion-proof), US915)",https://buy.advantech.com/I-O-Devices-Communication/Wireless-IoT-Sensors-Wireless-I-O-Modules/model-WISE-2410X-E21NA.htm
+ADVANTECH-LORA-SENSORS,board,sensor,"EVA-2210-NA — 3-phase current, 3 x 75 A CT (EVA-2000, US915)",https://www.advantech.com/en-us/products/b7e2306f-d561-4ca9-b0e3-33f7057e185f/eva-2210/mod_cda14700-1f0b-471f-9ca0-c37c2f268e8f
+ADVANTECH-LORA-SENSORS,board,sensor,"EVA-2212-NA — 3-phase current, 3 x 250 A CT (EVA-2000, US915)",https://www.advantech.com/en-us/products/b7e2306f-d561-4ca9-b0e3-33f7057e185f/eva-2212/mod_59e54005-aedb-48c6-aa84-eebb969f8aa5
+ADVANTECH-LORA-SENSORS,board,sensor,"EVA-2310-NA — Temperature + humidity (EVA-2000, US915)",https://www.advantech.com/en-us/products/b7e2306f-d561-4ca9-b0e3-33f7057e185f/eva-2310/mod_78957a05-0165-492b-a390-454221f0d595
+ADVANTECH-LORA-SENSORS,board,sensor,"EVA-2311-NA — Temperature, PT1000 probe (EVA-2000, US915)",https://www.advantech.com/en-us/products/b7e2306f-d561-4ca9-b0e3-33f7057e185f/eva-2311/mod_facb839c-5ba5-4a4f-9718-13b12d2c2013
+ADVANTECH-LORA-SENSORS,board,sensor,"EVA-2510-NA — Water leak (EVA-2000, US915)",https://www.advantech.com/en-us/products/b7e2306f-d561-4ca9-b0e3-33f7057e185f/eva-2510/mod_ea9dcebe-33be-4d77-8ddd-8ecb181bd1ab
+ADVANTECH-LORA-SENSORS,board,sensor,"LEO-S552-THG0 — Temperature + humidity (LEO-S, 915 MHz (G0))",https://www.advantech.com/en-us/products/adce0ba1-1b29-4cf1-b5cc-71e36bbb8793/leo-s552-th/mod_69e812a7-eaab-438a-8e1e-da9ef13ef098
+ADVANTECH-LORA-SENSORS,board,sensor,"LEO-S552-TPG0 — Dual PT100 probe temperature, LCD (LEO-S, 915 MHz (G0))",https://www.advantech.com/en-us/products/adce0ba1-1b29-4cf1-b5cc-71e36bbb8793/leo-s552-tp/mod_6cf2810f-515b-441d-89e6-1e3303b78fb5
+ADVANTECH-LORA-SENSORS,board,sensor,"LEO-S572-TPG0 — Probe temperature (LEO-S, 915 MHz (G0))",https://www.advantech.com/en-us/products/adce0ba1-1b29-4cf1-b5cc-71e36bbb8793/leo-s572-tp/mod_3ad1bc8f-c6bb-485a-a3d4-9e41e966d34c
+ADVANTECH-LORA-SENSORS,board,sensor,"LEO-S573-C2G0 — CO2 + temperature + humidity (LEO-S, 915 MHz (G0))",https://www.advantech.com/en-us/products/adce0ba1-1b29-4cf1-b5cc-71e36bbb8793/leo-s573-c2/mod_1e4c19d8-b0a3-40d0-9994-a3a7f06bc720
+ADVANTECH-LORA-SENSORS,board,sensor,"LEO-S592-AQG0 — 7-in-1 air quality (temp, humidity, CO2, PM2.5/PM10, HCHO, light) (LEO-S, 915 MHz (G0))",https://www.advantech.com/en-us/products/adce0ba1-1b29-4cf1-b5cc-71e36bbb8793/leo-s592-aq/mod_d05ae01f-680d-4fbf-9e5a-de8f2602db17
+ADVANTECH-LORA-SENSORS,board,sensor,"LEO-S592-TPG0 — Insertion temperature (LEO-S, 915 MHz (G0))",https://www.advantech.com/en-us/products/adce0ba1-1b29-4cf1-b5cc-71e36bbb8793/leo-s592-tp/mod_44a14f9f-cadb-461f-b3c8-101dbf5a34dd
+ADVANTECH-LORA-SENSORS,board,sensor,"LEO-S595-MSG0 — Door/window open-close, tamper (LEO-S, 915 MHz (G0))",https://www.advantech.com/en-us/products/adce0ba1-1b29-4cf1-b5cc-71e36bbb8793/leo-s595-ms/mod_cde72142-e9d6-4031-87db-8f8d40f0c3ae
+ADVANTECH-LORA-SENSORS,board,sensor,"LEO-S595-WBG0 — Smart button (LEO-S, 915 MHz (G0))",https://www.advantech.com/en-us/products/adce0ba1-1b29-4cf1-b5cc-71e36bbb8793/leo-s595-wb/mod_afdc608d-3936-4daf-af9f-4fa76f9b3317
+ADVANTECH-LORA-SENSORS,board,sensor,"LEO-S550-DAG0 — DAQ controller: DIO, AI, RS232/RS485, 2 x PT100 (LEO-S, 915 MHz (G0))",https://www.advantech.com/en-us/products/adce0ba1-1b29-4cf1-b5cc-71e36bbb8793/leo-s550-da/mod_efdbcf00-8b57-474f-a90d-d5a8f5a13725
+ADVANTECH-LORA-SENSORS,board,sensor,"TREK-120-BNLUS0A0 — Cold-chain temperature + humidity (TREK, US 902-928 MHz) [private LoRa, not LoRaWAN]",https://www.advantech.com/en-us/products/adce0ba1-1b29-4cf1-b5cc-71e36bbb8793/trek-120/mod_b7cafa00-7027-4b0a-bb40-9bb023bab735
+ADVANTECH-LORA-SENSORS,board,sensor,"WISE-4610-NA — Base module; I/O via WISE-S614/S615/S617/S672 add-ons (WISE-4000, US915)",https://www.newark.com/advantech/wise-4610-na/wireless-i-o-module-50kbps-50vdc/dp/81AH0334
+ADVANTECH-LORA-SENSORS,board,sensor,"WISE-4610P-NA — Same as WISE-4610 plus GPS and battery (WISE-4000, US915) [discontinued]",https://www.newark.com/advantech/wise-4610p-na/advanced-indus-wireless-i-o-mod/dp/54AH9767
+ADVANTECH-LORA-SENSORS,board,sensor,"WISE-2200-MNA — RS-485 Modbus bridge (WISE-2000, US915)",https://www.newark.com/advantech/wise-2200-mna/lorawan-rs-485-modbus-i-o-module/dp/51AK4038
+ADVANTECH-LORA-SENSORS,board,sensor,"BB-WSW2C42100-1 — 4 AI, 2 DI, 1 DO (Wzzard LRPv2 (B+B), US915)",https://www.newark.com/advantech/bb-wsw2c42100-1/lorawan-node-w-power-monitoring/dp/64AH2377
+ADVANTECH-LORA-SENSORS,board,sensor,"BB-WSW2C00015-1 — RS-485 Modbus RTU (Wzzard LRPv2 (B+B), US915)",https://www.newark.com/advantech/bb-wsw2c00015-1/lorawan-node-w-rs485-tx-915mhz/dp/64AH2376
+EZURIO-RS1XX,board,sensor,"455-0001 — Temperature + humidity (Sentrius RS1xx, US915)",https://www.newark.com/laird/455-0001/wireless-sensor-temp-humidity/dp/49AC5646
+EZURIO-RS1XX,board,sensor,"455-00040 — External open/closed + integrated temp/humidity (Sentrius RS1xx, US915)",https://www.ezurio.com/part/455-00040
+EZURIO-RS1XX,board,sensor,"455-00070 — External temperature probe (Sentrius RS1xx, US915)",https://www.ezurio.com/part/455-00070
+EZURIO-RS1XX,board,sensor,"455-00103 — External RTD temperature (Sentrius RS1xx, US915)",https://www.ezurio.com/part/455-00103
+EZURIO-RS1XX,board,sensor,"450-00104-K1 — Internal temperature (Sentrius RS26x, North America)",https://www.ezurio.com/part/450-00104-k1-1
+EZURIO-RS1XX,board,sensor,"450-00133-K1 — External thermistor probe (Sentrius RS26x, North America)",https://www.ezurio.com/part/450-00133-k1
+EZURIO-RS1XX,board,sensor,"455-0002 — Temperature + humidity (Sentrius RS1xx, EU868)",https://www.newark.com/ezurio/455-0002/wireless-sensor-temp-humidity/dp/49AC5647
+SEEED-SENSECAP,board,sensor,"SenseCAP S2101 (114992867) — Air temperature + humidity, Multi-band incl. US915",https://www.seeedstudio.com/SenseCAP-S2101-LoRaWAN-Air-Temperature-and-Humidity-Sensor-p-5354.html
+SEEED-SENSECAP,board,sensor,"SenseCAP S2102 (114992868) — Light intensity, Multi-band incl. US915",https://www.seeedstudio.com/SenseCAP-S2102-LoRaWAN-Light-Intensity-Sensor-p-5355.html
+SEEED-SENSECAP,board,sensor,"SenseCAP S2103 (114992869) — CO2 + temperature + humidity, Multi-band incl. US915",https://www.seeedstudio.com/SenseCAP-S2103-LoRaWAN-CO2-Temperature-and-Humidity-Sensor-p-5356.html
+SEEED-SENSECAP,board,sensor,"SenseCAP S2104 (114992870) — Soil moisture + temperature, Multi-band incl. US915",https://www.seeedstudio.com/SenseCAP-S2104-LoRaWAN-Soil-Temperature-and-Moisture-Sensor-p-5357.html
+SEEED-SENSECAP,board,sensor,"SenseCAP S2105 (114992871) — Soil moisture + temperature + EC, Multi-band incl. US915",https://www.seeedstudio.com/SenseCAP-S2105-LoRaWAN-Soil-Temperature-Moisture-and-EC-Sensor-p-5358.html
+SEEED-SENSECAP,board,sensor,"SenseCAP S2106 (101070001) — pH, Multi-band incl. US915",https://www.seeedstudio.com/SenseCAP-S2106-p-5647.html
+SEEED-SENSECAP,board,sensor,"SenseCAP S2107 (114993078) — PT1000 temperature (up to 3 probes), Multi-band incl. US915",https://www.seeedstudio.com/SenseCAP-S2107-Temperature-Sensor-p-5807.html
+SEEED-SENSECAP,board,sensor,"SenseCAP S2108 (101070021) — Soil moisture, temperature, bulk + pore EC, Multi-band incl. US915",https://www.seeedstudio.com/SenseCAP-S2108-Soil-Moisture-Temperature-and-Pore-EC-Sensor-p-5825.html
+SEEED-SENSECAP,board,sensor,"SenseCAP S2120 (101990961) — 8-in-1 weather (temp, humidity, wind, rain, light, UV, pressure), Multi-band incl. US915",https://www.seeedstudio.com/sensecap-s2120-lorawan-8-in-1-weather-sensor-p-5436.html
+SEEED-SENSECAP,board,sensor,"SenseCAP S2100 data logger (114992872) — RS485/analog/GPIO sensors to LoRaWAN, Multi-band incl. US915",https://www.seeedstudio.com/SenseCAP-S2100-LoRaWAN-Data-Logger-p-5361.html
+SEEED-SENSECAP,board,sensor,"SenseCAP A1101 Vision AI (101990962) — Camera AI (people count, meter reading), Multi-band incl. US915",https://www.seeedstudio.com/SenseCAP-A1101-LoRaWAN-Vision-AI-Sensor-p-5367.html
+SEEED-SENSECAP,board,sensor,"SenseCAP T1000-A (114993073) — Position + temperature, light, accelerometer, Multi-band incl. US915",https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-A-p-5697.html
+SEEED-SENSECAP,board,sensor,"SenseCAP T1000-B (114993106) — Position only, Multi-band incl. US915",https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-B-p-5698.html
+SEEED-SENSECAP,board,sensor,"SenseCAP T1000-E for LoRaWAN (114993591) — Position + temperature, light, accelerometer, Multi-band incl. US915",https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-LoRaWAN-p-6408.html
+SEEED-SENSECAP,board,sensor,"SenseCAP T2000-A (100082900) — GNSS/BLE position + accelerometer, tamper, Multi-band incl. US915",https://www.seeedstudio.com/SenseCAP-Asset-Tracker-T2000-A-p-6580.html
+SEEED-SENSECAP,board,sensor,"SenseCAP T2000-B (100057727) — As T2000-A + Wi-Fi scan, Multi-band incl. US915",https://www.seeedstudio.com/SenseCAP-Asset-Tracker-T2000-B-p-6581.html
+SEEED-SENSECAP,board,sensor,"SenseCAP T2000-C (100087298) — As T2000-A + solar panel, Multi-band incl. US915",https://www.seeedstudio.com/SenseCAP-Asset-Tracker-T2000-C-p-6582.html
+SEEED-SENSECAP,board,sensor,"SenseCAP Wireless Air Temp & Humidity (gen 1) (114991730) — Air temperature + humidity, US915 [discontinued]",https://www.seeedstudio.com/LoRaWAN-Air-Temperature-and-Humidity-Sensor-US915-p-4314.html
+OTHER-LORA-SENSORS,board,sensor,"TTN The Things Node (TTN-ND-915) — Temperature, light, accelerometer, button, US915 [discontinued]",https://www.newark.com/the-things-network/ttn-nd-915/accessory-type-sensor-node-development/dp/05AC1809
+OTHER-LORA-SENSORS,board,sensor,"TTN Generic Node (Sensor Edition) (114992725) — Temperature + humidity, accelerometer, EU868 / US915",https://www.seeedstudio.com/Generic-Node-p-5906.html
+OTHER-LORA-SENSORS,board,sensor,"Yokogawa Sushi Sensor (XS770A) — Vibration + surface temperature, US915 (area 3)",https://www.yokogawa.com/us/solutions/sushi-sensor/wireless-vibration-sushisensor
+OTHER-LORA-SENSORS,board,sensor,"Yokogawa Sushi Sensor communication module (XS110A) — LoRaWAN radio/battery module for XS530 / XS550, US915 (area 3)",https://www.yokogawa.com/solutions/sushi-sensor/wireless-temperature-sushisensor
+OTHER-LORA-SENSORS,board,sensor,"Yokogawa Sushi Sensor pressure module (XS530) — Gauge pressure + temperature, via XS110A",https://yokogawa.com/us/solutions/products-platforms/field-instruments/sushi-sensor-e/wireless-pressure-sensor-e
+OTHER-LORA-SENSORS,board,sensor,"Yokogawa Sushi Sensor temperature module (XS550) — 2-channel thermocouple, via XS110A",https://www.yokogawa.com/solutions/sushi-sensor/wireless-temperature-sushisensor
+OTHER-LORA-SENSORS,board,sensor,"Honeywell Versatilis Transmitter (HVT100) — Vibration, acoustics, surface/ambient temperature, pressure, humidity, Multi-region incl. US915",https://process.honeywell.com/us/en/products/field-instruments/iot-sensor-solutions/equipment-health-monitoring-hvt/honeywell-versatilis-transmitter
+OTHER-LORA-SENSORS,board,sensor,"Honeywell Versatilis Signal Scout (HVSS100) — Methane leak, EU868 seen; US band not verified",https://process.honeywell.com/us/en/products/field-instruments/iot-sensor-solutions/iot-gas-sensors/honeywell-versatilis-signal-scout-methane-sensor
+OTHER-LORA-SENSORS,board,sensor,"Carlo Gavazzi UWP-A wireless endpoint adapter (UWPAM1US1L2X) — RS485 energy-meter data to LoRaWAN, US915",https://www.gavazziautomation.com/fileadmin/images/PIM/DATASHEET/ENG/UWPA_UWPM_DS_ENG.pdf
+OTHER-LORA-SENSORS,board,sensor,"Carlo Gavazzi UWP-A wireless endpoint adapter (UWPAM1US1L1X) — RS485 energy-meter data to LoRaWAN, EU868",https://www.gavazziautomation.com/fileadmin/images/PIM/DATASHEET/ENG/UWPA_UWPM_DS_ENG.pdf
+OTHER-LORA-SENSORS,board,sensor,"Carlo Gavazzi In-ground parking-bay sensor (SBPWSI1) — Vehicle presence (magnetic), EU868 only",https://www.gavazziautomation.com/fileadmin/images/PIM/DATASHEET/ITA/SBPWSIx_DS_ITA_2019_11_29.pdf
+OTHER-LORA-SENSORS,board,sensor,"Pepperl+Fuchs WILSEN.sonic.level (WS-UCC2500-F406-B41-01-02) — Ultrasonic fill level + temperature + GPS, EU868 [discontinued]",https://pepperl-fuchs.com/usa/en/classid_30604.htm
+OTHER-LORA-SENSORS,board,sensor,"Pepperl+Fuchs WILSEN.sonic.level (WS-UCC4000-F406-B41-01-02) — Ultrasonic fill level + temperature + GPS, EU868 [discontinued]",https://pepperl-fuchs.com/usa/en/classid_30604.htm
+OTHER-LORA-SENSORS,board,sensor,"Pepperl+Fuchs WILSEN.sonic.level (WS-UC7000-F406-B41-01-02) — Ultrasonic fill level + temperature + GPS, EU868 [discontinued]",https://pepperl-fuchs.com/usa/en/classid_30604.htm
+OTHER-LORA-SENSORS,board,sensor,"Pepperl+Fuchs WILSEN.sonic.level (WS-UCC2500-F406-B41-01-02-IBC) — Ultrasonic fill level + temperature + GPS, EU868 [discontinued]",https://pepperl-fuchs.com/usa/en/classid_30604.htm
+OTHER-LORA-SENSORS,board,sensor,"Pepperl+Fuchs WILSEN.sonic.distance (WS-UCC2500-F406-B41-01-02-Y) — Ultrasonic distance, EU868 [discontinued]",https://pepperl-fuchs.com/usa/en/classid_30604.htm
+OTHER-LORA-SENSORS,board,sensor,"Pepperl+Fuchs WILSEN.sonic.distance (WS-UCC4000-F406-B41-01-02-Y) — Ultrasonic distance, EU868 [discontinued]",https://pepperl-fuchs.com/usa/en/classid_30604.htm
+OTHER-LORA-SENSORS,board,sensor,"Pepperl+Fuchs WILSEN.sonic.distance (WS-UC7000-F406-B41-01-02-Y) — Ultrasonic distance, EU868 [discontinued]",https://pepperl-fuchs.com/usa/en/classid_30604.htm
+OTHER-LORA-SENSORS,board,sensor,"Pepperl+Fuchs WILSEN.valve (WS-VAL-2N-F406-B41-01-02) — Valve position, EU868 [discontinued]",https://pepperl-fuchs.com/usa/en/classid_30604.htm
+OTHER-LORA-SENSORS,board,sensor,"Pepperl+Fuchs WILSEN.valve (WS-VAL-2N4-F406-B41-01-02) — Valve position, EU868 [discontinued]",https://pepperl-fuchs.com/usa/en/classid_30604.htm
+OTHER-LORA-SENSORS,board,sensor,"Pepperl+Fuchs WILSEN.valve (WS-VAL-2ZL-F406-B41-01-02) — Valve position, EU868 [discontinued]",https://pepperl-fuchs.com/usa/en/classid_30604.htm
+OTHER-LORA-SENSORS,board,sensor,"Pepperl+Fuchs WILSEN.valve (WS-VAL-4ZL-F406-B41-01-02) — Valve position, EU868 [discontinued]",https://pepperl-fuchs.com/usa/en/classid_30604.htm
+OTHER-LORA-SENSORS,board,sensor,"Pepperl+Fuchs WILSEN.node (WSN-2N-F406-B41-01-02) — Switch-contact sensor node, EU868 [discontinued]",https://pepperl-fuchs.com/usa/en/classid_30604.htm
+OTHER-LORA-SENSORS,board,sensor,"Pepperl+Fuchs WILSEN.node (WSN-2ZL-F406-B41-01-02) — Switch-contact sensor node, EU868 [discontinued]",https://pepperl-fuchs.com/usa/en/classid_30604.htm
+OTHER-LORA-SENSORS,board,sensor,"Vantron LoRaWAN wireless sensor (VT-SNS-LORA) — Temperature, humidity, light, 3-axis acceleration, GNSS, 915 MHz (also 490 MHz)",https://vantrontech.us/product/3258
+OTHER-LORA-SENSORS,board,sensor,"Semtech LoRa Edge Tracker Reference Design (LR1110TRK1CKS) — Location tracker, US915",https://www.semtech.com/products/wireless-rf/lora-edge/lr1110trk1cks
+OTHER-LORA-SENSORS,board,sensor,"Semtech LoRa Edge Tracker Reference Design (LR1110TRK1BKS) — Location tracker, EU868",https://www.semtech.com/products/wireless-rf/lora-edge/lr1110trk1bks
+OTHER-LORA-SENSORS,board,sensor,"ST LoRa IoT tracker (STEVAL-STRKT01) — GNSS, motion, humidity/temperature, pressure, EU868 / US915 [NRND]",https://www.st.com/en/evaluation-tools/steval-strkt01.html

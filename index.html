@@ -415,8 +415,9 @@ const integLabel=s=>String(s||"").split(" / ")[0].trim();   // "Tria / NXP" -> "
 const KIND_META={
   buy:{ic:"🛒",label:"Buy"},quickstart:{ic:"⚡",label:"QuickStart"},developer:{ic:"🛠️",label:"Developer guide"},
   demo:{ic:"🎬",label:"Demo"},webinar:{ic:"🎙️",label:"Webinar"},video:{ic:"▶️",label:"Video"},
-  blog:{ic:"✍️",label:"Blog"},doc:{ic:"📄",label:"Docs"},info:{ic:"🔗",label:"More info"}};
-const GROUP_ORDER=["quickstart","developer","demo","webinar","video","blog","doc","info"];
+  blog:{ic:"✍️",label:"Blog"},doc:{ic:"📄",label:"Docs"},info:{ic:"🔗",label:"More info"},
+  sensor:{ic:"📡",label:"Sensor models"}};
+const GROUP_ORDER=["quickstart","developer","demo","webinar","video","blog","doc","info","sensor"];
 
 const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));

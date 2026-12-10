@@ -89,9 +89,9 @@ for row in brows:
     if str(row.get("AWS Qualified") or "").lower() == "yes": quals.append("AWS Qualified")
     if str(row.get("Greengrass") or "").lower() == "yes": quals.append("Greengrass")
     img_local = str(row.get("Image Local") or "").strip()
+    _KIND_ORDER = ["buy","quickstart","developer","demo","webinar","video","blog","doc","info","sensor"]
     res = sorted(res_by_board.get(pn.lower(), []),
-                 key=lambda x: ["buy","quickstart","developer","demo","webinar","video","blog","doc","info"].index(x["kind"])
-                 if x["kind"] in ["buy","quickstart","developer","demo","webinar","video","blog","doc","info"] else 99)
+                 key=lambda x: _KIND_ORDER.index(x["kind"]) if x["kind"] in _KIND_ORDER else 99)
     buy = next((x["url"] for x in res if x["kind"] == "buy"), None)
     integrator = str(row.get("Manufacturer") or "Other").strip()
     silicon = str(row.get("Silicon") or "").strip() or integrator   # vendor = silicon (chip maker)
