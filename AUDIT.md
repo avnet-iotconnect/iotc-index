@@ -1,6 +1,6 @@
 # /IOTCONNECT Index — Audit Report
 
-_Generated 2026-12-07T20:29:27Z_  ·  242 listings · 103 boards (94 in use) · 17 manufacturers · 252 resources
+_Generated 2026-12-10T18:20:56Z_  ·  244 listings · 103 boards (94 in use) · 17 manufacturers · 252 resources
 
 ## ⚠ Boards referenced but missing from the Boards sheet
 - none — every referenced board is defined.
@@ -20,8 +20,7 @@ _Generated 2026-12-07T20:29:27Z_  ·  242 listings · 103 boards (94 in use) · 
 - NXP · NXP MaaXBoard Mini (AES-MC-SBC-IMX8MINI-G)
 
 ## Org repos with no listing (candidates to add)
-- iotc-arduino-app-lab-demos — no description
-- iotc-arduino-uno-q-xgo-duck — no description
+- none — every public repo has a listing.
 
 ## ⚠ Broken GitHub links (404)
 - none — every GitHub link resolves.

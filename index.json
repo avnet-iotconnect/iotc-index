@@ -1,6 +1,6 @@
 {
   "org": "avnet-iotconnect",
-  "generated": "2026-12-07T20:29:27Z",
+  "generated": "2026-12-10T18:20:56Z",
   "pagesUrl": "https://avnet-iotconnect.github.io/iotc-index/",
   "imageBase": "https://saleshosted.z13.web.core.windows.net/images/boards/",
   "imageLocalBase": "assets/boards/",
@@ -100,7 +100,7 @@
       "logo": "assets/brand/qualcomm-logo.svg",
       "info": null,
       "boards": 4,
-      "listings": 11
+      "listings": 13
     },
     {
       "name": "Realtek",
@@ -340,15 +340,15 @@
     "topics": [
       {
         "tag": "edge-ai",
-        "count": 84
+        "count": 86
       },
       {
         "tag": "vision",
-        "count": 49
+        "count": 50
       },
       {
         "tag": "sensors",
-        "count": 39
+        "count": 40
       },
       {
         "tag": "gateway",
@@ -396,7 +396,7 @@
       },
       {
         "tag": "audio",
-        "count": 12
+        "count": 13
       },
       {
         "tag": "freertos",
@@ -431,6 +431,10 @@
         "count": 9
       },
       {
+        "tag": "robotics",
+        "count": 8
+      },
+      {
         "tag": "at-commands",
         "count": 7
       },
@@ -444,10 +448,6 @@
       },
       {
         "tag": "predictive-maintenance",
-        "count": 7
-      },
-      {
-        "tag": "robotics",
         "count": 7
       },
       {
@@ -1056,7 +1056,7 @@
         ],
         "integrator": "Arduino",
         "maker": "Arduino",
-        "listings": 2
+        "listings": 4
       },
       {
         "slug": "abx00181",
@@ -4035,12 +4035,12 @@
     ]
   },
   "counts": {
-    "total": 242,
+    "total": 244,
     "manufacturers": 17,
     "boards": 103,
     "sdks": 28,
     "tools": 6,
-    "examples": 208,
+    "examples": 210,
     "models": 26,
     "guides": 95,
     "demos": 13,
@@ -17170,6 +17170,118 @@
       ],
       "makers": [
         "AMD"
+      ]
+    },
+    {
+      "repo": "iotc-arduino-uno-q-xgo-duck",
+      "url": "https://github.com/avnet-iotconnect/iotc-arduino-uno-q-xgo-duck",
+      "displayName": "Arduino UNO Q — XGO-Duck Biped Robot",
+      "description": "The Luwu Dynamics XGO-Duck biped robot driven entirely from /IOTCONNECT, with a single Arduino UNO Q as its only computer: the board balances and walks it, runs its neural networks, serves its web pages and connects it to the cloud. The dashboard walks, strafes and turns the duck, switches postures, triggers tricks (kicks, pick, tumble), charts battery and tilt, and keeps Stop / Torque-off safety controls that always reach the robot. An audio/video kit upgrade is in the works.",
+      "category": "sample",
+      "status": "beta",
+      "release": null,
+      "languages": [
+        "Python",
+        "C++"
+      ],
+      "features": [
+        "edge-ai",
+        "robotics"
+      ],
+      "stars": 0,
+      "updated": "2026-12-10T18:19:41Z",
+      "image": null,
+      "dashboards": [
+        "https://raw.githubusercontent.com/avnet-iotconnect/iotc-arduino-uno-q-xgo-duck/main/docs/images/iotconnect-dashboard.png"
+      ],
+      "photos": [
+        "https://raw.githubusercontent.com/avnet-iotconnect/iotc-arduino-uno-q-xgo-duck/main/docs/images/xgo-duck-hero.jpg"
+      ],
+      "models": [],
+      "described": true,
+      "hidden": false,
+      "id": "arduino-uno-q-xgo-duck-biped-robot",
+      "boards": [
+        {
+          "slug": "arduino-uno-q",
+          "vendor": "Qualcomm",
+          "name": "Arduino UNO Q",
+          "maker": "Arduino",
+          "integrator": "Arduino",
+          "partNumber": "ARDUINO-UNO-Q",
+          "imageLocal": "assets/boards/ARDUINO-UNO-Q.jpg"
+        }
+      ],
+      "board": {
+        "slug": "arduino-uno-q",
+        "vendor": "Qualcomm",
+        "name": "Arduino UNO Q",
+        "maker": "Arduino",
+        "integrator": "Arduino",
+        "partNumber": "ARDUINO-UNO-Q",
+        "imageLocal": "assets/boards/ARDUINO-UNO-Q.jpg"
+      },
+      "manufacturers": [
+        "Qualcomm"
+      ],
+      "makers": [
+        "Arduino"
+      ]
+    },
+    {
+      "repo": "iotc-arduino-app-lab-demos",
+      "url": "https://github.com/avnet-iotconnect/iotc-arduino-app-lab-demos",
+      "displayName": "Arduino App Lab — Cloud Demo Collection",
+      "description": "Dozens of ready-to-run Arduino App Lab apps for the UNO Q, each wired to /IOTCONNECT with its own README, device template and dashboard: from blink and sensor telemetry through on-device vision (object, pose and face detection), audio classification and keyword spotting, to LLM chatbots, an edge speech assistant, games and a smart mirror. Pick an app folder, import its template, and it streams to the cloud.",
+      "category": "sample",
+      "status": "beta",
+      "release": null,
+      "languages": [
+        "Python",
+        "C++"
+      ],
+      "features": [
+        "audio",
+        "edge-ai",
+        "sensors",
+        "vision"
+      ],
+      "stars": 0,
+      "updated": "2026-12-10T18:19:42Z",
+      "image": null,
+      "dashboards": [
+        "https://raw.githubusercontent.com/avnet-iotconnect/iotc-arduino-app-lab-demos/main/app-configs/air-quality-monitoring/aqm-dashboard.jpg"
+      ],
+      "photos": [],
+      "models": [],
+      "described": true,
+      "hidden": false,
+      "id": "arduino-app-lab-cloud-demo-collection",
+      "boards": [
+        {
+          "slug": "arduino-uno-q",
+          "vendor": "Qualcomm",
+          "name": "Arduino UNO Q",
+          "maker": "Arduino",
+          "integrator": "Arduino",
+          "partNumber": "ARDUINO-UNO-Q",
+          "imageLocal": "assets/boards/ARDUINO-UNO-Q.jpg"
+        }
+      ],
+      "board": {
+        "slug": "arduino-uno-q",
+        "vendor": "Qualcomm",
+        "name": "Arduino UNO Q",
+        "maker": "Arduino",
+        "integrator": "Arduino",
+        "partNumber": "ARDUINO-UNO-Q",
+        "imageLocal": "assets/boards/ARDUINO-UNO-Q.jpg"
+      },
+      "manufacturers": [
+        "Qualcomm"
+      ],
+      "makers": [
+        "Arduino"
       ]
     }
   ]
