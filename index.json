@@ -1,6 +1,6 @@
 {
   "org": "avnet-iotconnect",
-  "generated": "2026-12-10T18:44:59Z",
+  "generated": "2026-12-10T19:41:57Z",
   "pagesUrl": "https://avnet-iotconnect.github.io/iotc-index/",
   "imageBase": "https://saleshosted.z13.web.core.windows.net/images/boards/",
   "imageLocalBase": "assets/boards/",
@@ -131,8 +131,8 @@
       "slug": "semtech",
       "logo": null,
       "info": null,
-      "boards": 5,
-      "listings": 5
+      "boards": 10,
+      "listings": 10
     },
     {
       "name": "TE Connectivity",
@@ -337,6 +337,7 @@
       "Raspberry Pi",
       "Seeed Studio",
       "SparkFun",
+      "TE Connectivity",
       "Tria"
     ],
     "topics": [
@@ -350,11 +351,11 @@
       },
       {
         "tag": "sensors",
-        "count": 44
+        "count": 49
       },
       {
         "tag": "gateway",
-        "count": 39
+        "count": 44
       },
       {
         "tag": "zephyr",
@@ -378,6 +379,10 @@
       },
       {
         "tag": "greengrass",
+        "count": 20
+      },
+      {
+        "tag": "lora",
         "count": 20
       },
       {
@@ -418,10 +423,6 @@
       },
       {
         "tag": "fpga",
-        "count": 11
-      },
-      {
-        "tag": "lora",
         "count": 11
       },
       {
@@ -474,10 +475,6 @@
       },
       {
         "tag": "hailo",
-        "count": 4
-      },
-      {
-        "tag": "lorawan",
         "count": 4
       },
       {
@@ -931,6 +928,42 @@
         "listings": 2
       },
       {
+        "slug": "advantech-lora-sensors",
+        "vendor": "Semtech",
+        "name": "Advantech WISE / EVA / LEO LoRaWAN Sensors & I/O",
+        "partNumber": "ADVANTECH-LORA-SENSORS",
+        "image": null,
+        "imageLocal": "assets/boards/ADVANTECH-LORA-SENSORS.jpg",
+        "link": "https://www.advantech.com/en-us/products/b7e2306f-d561-4ca9-b0e3-33f7057e185f/wise-2410/mod_25018dc7-355c-40b4-bf9b-c93f6c73f1a0",
+        "buy": "https://www.newark.com/advantech/wise-2410-nb/sensor/dp/59AJ7844",
+        "qualifications": [],
+        "tags": [
+          "lora",
+          "lorawan",
+          "sensors"
+        ],
+        "resources": [
+          {
+            "kind": "buy",
+            "title": "Buy WISE-2410 on Newark",
+            "url": "https://www.newark.com/advantech/wise-2410-nb/sensor/dp/59AJ7844"
+          },
+          {
+            "kind": "quickstart",
+            "title": "LoRaWAN Device Onboarding Guide",
+            "url": "https://github.com/avnet-iotconnect/iotc-lora-demos/blob/master/docs/iotc-lora-device-onboard.md"
+          },
+          {
+            "kind": "doc",
+            "title": "Avnet/Newark LoRaWAN Sensor List (CSV)",
+            "url": "https://github.com/avnet-iotconnect/iotc-lora-demos/blob/master/docs/lora-sensors-avnet-newark.csv"
+          }
+        ],
+        "integrator": "Advantech",
+        "maker": "Advantech",
+        "listings": 1
+      },
+      {
         "slug": "mic-710ail",
         "vendor": "NVIDIA",
         "name": "AI System (Lite) Based on NVIDIA® Jetson Nano",
@@ -1107,7 +1140,10 @@
         "link": "https://www.st.com/en/evaluation-tools/steval-astra1b.html",
         "buy": "https://www.newark.com/stmicroelectronics/steval-astra1b/refr-design-board-arm-cortex-m0/dp/33AK9318",
         "qualifications": [],
-        "tags": [],
+        "tags": [
+          "lora",
+          "lorawan"
+        ],
         "resources": [
           {
             "kind": "buy",
@@ -1561,7 +1597,10 @@
         "link": "https://www.renesas.com/en/design-resources/boards-kits/ek-ra2l1",
         "buy": null,
         "qualifications": [],
-        "tags": [],
+        "tags": [
+          "lora",
+          "lorawan"
+        ],
         "resources": [],
         "integrator": "Renesas",
         "maker": "Renesas",
@@ -1640,6 +1679,42 @@
         "listings": 1
       },
       {
+        "slug": "ezurio-rs1xx",
+        "vendor": "Semtech",
+        "name": "Ezurio Sentrius RS1xx / RS26x LoRaWAN Sensors",
+        "partNumber": "EZURIO-RS1XX",
+        "image": null,
+        "imageLocal": "assets/boards/EZURIO-RS1XX.png",
+        "link": "https://www.ezurio.com/part/455-0001",
+        "buy": "https://www.newark.com/laird/455-0001/wireless-sensor-temp-humidity/dp/49AC5646",
+        "qualifications": [],
+        "tags": [
+          "lora",
+          "lorawan",
+          "sensors"
+        ],
+        "resources": [
+          {
+            "kind": "buy",
+            "title": "Buy RS1xx on Newark",
+            "url": "https://www.newark.com/laird/455-0001/wireless-sensor-temp-humidity/dp/49AC5646"
+          },
+          {
+            "kind": "quickstart",
+            "title": "LoRaWAN Device Onboarding Guide",
+            "url": "https://github.com/avnet-iotconnect/iotc-lora-demos/blob/master/docs/iotc-lora-device-onboard.md"
+          },
+          {
+            "kind": "doc",
+            "title": "Avnet/Newark LoRaWAN Sensor List (CSV)",
+            "url": "https://github.com/avnet-iotconnect/iotc-lora-demos/blob/master/docs/lora-sensors-avnet-newark.csv"
+          }
+        ],
+        "integrator": "Ezurio",
+        "maker": "Ezurio",
+        "listings": 1
+      },
+      {
         "slug": "fpb-ra0e2",
         "vendor": "Renesas",
         "name": "Fast Prototyping Board for RA0E2 MCU Group",
@@ -1649,7 +1724,10 @@
         "link": "https://www.renesas.com/en/design-resources/boards-kits/fpb-ra0e2",
         "buy": null,
         "qualifications": [],
-        "tags": [],
+        "tags": [
+          "lora",
+          "lorawan"
+        ],
         "resources": [],
         "integrator": "Renesas",
         "maker": "Renesas",
@@ -1665,7 +1743,10 @@
         "link": "https://www.renesas.com/en/design-resources/boards-kits/fpb-ra2e1",
         "buy": null,
         "qualifications": [],
-        "tags": [],
+        "tags": [
+          "lora",
+          "lorawan"
+        ],
         "resources": [],
         "integrator": "Renesas",
         "maker": "Renesas",
@@ -2234,6 +2315,42 @@
             "kind": "quickstart",
             "title": "LoRaWAN Gateway Onboarding Guide",
             "url": "https://github.com/avnet-iotconnect/iotc-lora-demos/blob/master/docs/iotc-gateway-onboard.md"
+          }
+        ],
+        "integrator": "MultiTech",
+        "maker": "MultiTech",
+        "listings": 1
+      },
+      {
+        "slug": "multitech-rbs",
+        "vendor": "Semtech",
+        "name": "MultiTech RBS301 / 304 / 306 LoRaWAN Sensors",
+        "partNumber": "MULTITECH-RBS",
+        "image": null,
+        "imageLocal": "assets/boards/MULTITECH-RBS.png",
+        "link": "https://multitech.com/all-products/lorawan-devices/",
+        "buy": "https://www.avnet.com/americas/product/multi-tech-systems/rbs304-1-us/evolve-114997061/",
+        "qualifications": [],
+        "tags": [
+          "lora",
+          "lorawan",
+          "sensors"
+        ],
+        "resources": [
+          {
+            "kind": "buy",
+            "title": "Buy MultiTech Sensors on Avnet",
+            "url": "https://www.avnet.com/americas/product/multi-tech-systems/rbs304-1-us/evolve-114997061/"
+          },
+          {
+            "kind": "quickstart",
+            "title": "LoRaWAN Device Onboarding Guide",
+            "url": "https://github.com/avnet-iotconnect/iotc-lora-demos/blob/master/docs/iotc-lora-device-onboard.md"
+          },
+          {
+            "kind": "doc",
+            "title": "Avnet/Newark LoRaWAN Sensor List (CSV)",
+            "url": "https://github.com/avnet-iotconnect/iotc-lora-demos/blob/master/docs/lora-sensors-avnet-newark.csv"
           }
         ],
         "integrator": "MultiTech",
@@ -2967,7 +3084,10 @@
         "link": "https://www.renesas.com/en/design-resources/boards-kits/fpb-ra0e1",
         "buy": null,
         "qualifications": [],
-        "tags": [],
+        "tags": [
+          "lora",
+          "lorawan"
+        ],
         "resources": [],
         "integrator": "Renesas",
         "maker": "Renesas",
@@ -3331,6 +3451,42 @@
         "integrator": "Microchip",
         "maker": "Microchip",
         "listings": 7
+      },
+      {
+        "slug": "seeed-sensecap",
+        "vendor": "Semtech",
+        "name": "Seeed SenseCAP LoRaWAN Sensors & Trackers",
+        "partNumber": "SEEED-SENSECAP",
+        "image": null,
+        "imageLocal": "assets/boards/SEEED-SENSECAP.png",
+        "link": "https://www.seeedstudio.com/SenseCAP-S2103-LoRaWAN-CO2-Temperature-and-Humidity-Sensor-p-5356.html",
+        "buy": "https://www.seeedstudio.com/SenseCAP-S2103-LoRaWAN-CO2-Temperature-and-Humidity-Sensor-p-5356.html",
+        "qualifications": [],
+        "tags": [
+          "lora",
+          "lorawan",
+          "sensors"
+        ],
+        "resources": [
+          {
+            "kind": "buy",
+            "title": "Buy on Seeed Studio",
+            "url": "https://www.seeedstudio.com/SenseCAP-S2103-LoRaWAN-CO2-Temperature-and-Humidity-Sensor-p-5356.html"
+          },
+          {
+            "kind": "quickstart",
+            "title": "LoRaWAN Device Onboarding Guide",
+            "url": "https://github.com/avnet-iotconnect/iotc-lora-demos/blob/master/docs/iotc-lora-device-onboard.md"
+          },
+          {
+            "kind": "doc",
+            "title": "Avnet/Newark LoRaWAN Sensor List (CSV)",
+            "url": "https://github.com/avnet-iotconnect/iotc-lora-demos/blob/master/docs/lora-sensors-avnet-newark.csv"
+          }
+        ],
+        "integrator": "Seeed Studio",
+        "maker": "Seeed Studio",
+        "listings": 1
       },
       {
         "slug": "steval-mkboxpro",
@@ -3852,7 +4008,10 @@
         "link": "https://www.st.com/en/evaluation-tools/nucleo-wl55jc.html",
         "buy": "https://www.newark.com/stmicroelectronics/nucleo-wl55jc1/dev-board-32bit-arm-cortex-m0/dp/14AJ2473",
         "qualifications": [],
-        "tags": [],
+        "tags": [
+          "lora",
+          "lorawan"
+        ],
         "resources": [
           {
             "kind": "buy",
@@ -3867,6 +4026,42 @@
         ],
         "integrator": "STMicroelectronics",
         "maker": "STMicroelectronics",
+        "listings": 1
+      },
+      {
+        "slug": "te-lora-sensors",
+        "vendor": "Semtech",
+        "name": "TE 8911N / 6911N / 5911N LoRaWAN Sensors",
+        "partNumber": "TE-LORA-SENSORS",
+        "image": null,
+        "imageLocal": "assets/boards/TE-LORA-SENSORS.jpg",
+        "link": "https://www.te.com/en/product-20023687-80.html",
+        "buy": "https://www.avnet.com/americas/product/te-connectivity/20023687-80/evolve-65905190/",
+        "qualifications": [],
+        "tags": [
+          "lora",
+          "lorawan",
+          "sensors"
+        ],
+        "resources": [
+          {
+            "kind": "buy",
+            "title": "Buy TE LoRaWAN Sensors on Avnet",
+            "url": "https://www.avnet.com/americas/product/te-connectivity/20023687-80/evolve-65905190/"
+          },
+          {
+            "kind": "quickstart",
+            "title": "LoRaWAN Device Onboarding Guide",
+            "url": "https://github.com/avnet-iotconnect/iotc-lora-demos/blob/master/docs/iotc-lora-device-onboard.md"
+          },
+          {
+            "kind": "doc",
+            "title": "Avnet/Newark LoRaWAN Sensor List (CSV)",
+            "url": "https://github.com/avnet-iotconnect/iotc-lora-demos/blob/master/docs/lora-sensors-avnet-newark.csv"
+          }
+        ],
+        "integrator": "TE Connectivity",
+        "maker": "TE Connectivity",
         "listings": 1
       },
       {
@@ -4168,14 +4363,14 @@
     ]
   },
   "counts": {
-    "total": 248,
+    "total": 253,
     "manufacturers": 17,
-    "boards": 107,
+    "boards": 112,
     "sdks": 28,
     "tools": 6,
-    "examples": 214,
+    "examples": 219,
     "models": 26,
-    "guides": 100,
+    "guides": 105,
     "demos": 13,
     "partners": 9
   },
@@ -6389,6 +6584,301 @@
       ],
       "makers": [
         "Advantech"
+      ]
+    },
+    {
+      "repo": "iotc-lora-demos",
+      "url": "https://github.com/avnet-iotconnect/iotc-lora-demos",
+      "displayName": "LoRaWAN Sensor Monitoring",
+      "description": "Onboard Renesas RA boards (FPB-RA0E1, FPB-RA0E2, FPB-RA2E1, EK-RA2L1) as LoRaWAN end-nodes that stream HS3001 temperature/humidity and sensor data to /IOTCONNECT. Precompiled demos pair each board with a Semtech SX1261/SX1262 LoRa shield and deliver telemetry through a Kerlink Wirnet LoRaWAN gateway running ChirpStack.",
+      "category": "sample",
+      "status": "beta",
+      "release": null,
+      "languages": [
+        "C"
+      ],
+      "features": [
+        "gateway",
+        "lora",
+        "sensors"
+      ],
+      "stars": 0,
+      "updated": "2025-05-09T17:10:06Z",
+      "image": "https://saleshosted.z13.web.core.windows.net/images/boards/ren-wireless-placard.JPG",
+      "dashboards": [
+        "https://saleshosted.z13.web.core.windows.net/dashboard/avt-awspoc/aws-ggl-dash1.PNG"
+      ],
+      "photos": [
+        "https://raw.githubusercontent.com/avnet-iotconnect/iotc-lora-demos/master/img/IoTC-LoRa-eco.JPG",
+        "https://saleshosted.z13.web.core.windows.net/images/demos/lorawan.png",
+        "https://raw.githubusercontent.com/avnet-iotconnect/iotc-lora-demos/master/img/ra0e2-setup.jpg",
+        "https://raw.githubusercontent.com/avnet-iotconnect/iotc-lora-demos/master/img/ra2l1-setup.jpg"
+      ],
+      "models": [],
+      "described": true,
+      "hidden": false,
+      "id": "lorawan-sensor-monitoring::te-lora-sensors",
+      "boards": [
+        {
+          "slug": "te-lora-sensors",
+          "vendor": "Semtech",
+          "name": "TE 8911N / 6911N / 5911N LoRaWAN Sensors",
+          "maker": "TE Connectivity",
+          "integrator": "TE Connectivity",
+          "partNumber": "TE-LORA-SENSORS",
+          "imageLocal": "assets/boards/TE-LORA-SENSORS.jpg"
+        }
+      ],
+      "board": {
+        "slug": "te-lora-sensors",
+        "vendor": "Semtech",
+        "name": "TE 8911N / 6911N / 5911N LoRaWAN Sensors",
+        "maker": "TE Connectivity",
+        "integrator": "TE Connectivity",
+        "partNumber": "TE-LORA-SENSORS",
+        "imageLocal": "assets/boards/TE-LORA-SENSORS.jpg"
+      },
+      "manufacturers": [
+        "Semtech"
+      ],
+      "makers": [
+        "TE Connectivity"
+      ]
+    },
+    {
+      "repo": "iotc-lora-demos",
+      "url": "https://github.com/avnet-iotconnect/iotc-lora-demos",
+      "displayName": "LoRaWAN Sensor Monitoring",
+      "description": "Onboard Renesas RA boards (FPB-RA0E1, FPB-RA0E2, FPB-RA2E1, EK-RA2L1) as LoRaWAN end-nodes that stream HS3001 temperature/humidity and sensor data to /IOTCONNECT. Precompiled demos pair each board with a Semtech SX1261/SX1262 LoRa shield and deliver telemetry through a Kerlink Wirnet LoRaWAN gateway running ChirpStack.",
+      "category": "sample",
+      "status": "beta",
+      "release": null,
+      "languages": [
+        "C"
+      ],
+      "features": [
+        "gateway",
+        "lora",
+        "sensors"
+      ],
+      "stars": 0,
+      "updated": "2025-05-09T17:10:06Z",
+      "image": "https://saleshosted.z13.web.core.windows.net/images/boards/ren-wireless-placard.JPG",
+      "dashboards": [
+        "https://saleshosted.z13.web.core.windows.net/dashboard/avt-awspoc/aws-ggl-dash1.PNG"
+      ],
+      "photos": [
+        "https://raw.githubusercontent.com/avnet-iotconnect/iotc-lora-demos/master/img/IoTC-LoRa-eco.JPG",
+        "https://saleshosted.z13.web.core.windows.net/images/demos/lorawan.png",
+        "https://raw.githubusercontent.com/avnet-iotconnect/iotc-lora-demos/master/img/ra0e2-setup.jpg",
+        "https://raw.githubusercontent.com/avnet-iotconnect/iotc-lora-demos/master/img/ra2l1-setup.jpg"
+      ],
+      "models": [],
+      "described": true,
+      "hidden": false,
+      "id": "lorawan-sensor-monitoring::multitech-rbs",
+      "boards": [
+        {
+          "slug": "multitech-rbs",
+          "vendor": "Semtech",
+          "name": "MultiTech RBS301 / 304 / 306 LoRaWAN Sensors",
+          "maker": "MultiTech",
+          "integrator": "MultiTech",
+          "partNumber": "MULTITECH-RBS",
+          "imageLocal": "assets/boards/MULTITECH-RBS.png"
+        }
+      ],
+      "board": {
+        "slug": "multitech-rbs",
+        "vendor": "Semtech",
+        "name": "MultiTech RBS301 / 304 / 306 LoRaWAN Sensors",
+        "maker": "MultiTech",
+        "integrator": "MultiTech",
+        "partNumber": "MULTITECH-RBS",
+        "imageLocal": "assets/boards/MULTITECH-RBS.png"
+      },
+      "manufacturers": [
+        "Semtech"
+      ],
+      "makers": [
+        "MultiTech"
+      ]
+    },
+    {
+      "repo": "iotc-lora-demos",
+      "url": "https://github.com/avnet-iotconnect/iotc-lora-demos",
+      "displayName": "LoRaWAN Sensor Monitoring",
+      "description": "Onboard Renesas RA boards (FPB-RA0E1, FPB-RA0E2, FPB-RA2E1, EK-RA2L1) as LoRaWAN end-nodes that stream HS3001 temperature/humidity and sensor data to /IOTCONNECT. Precompiled demos pair each board with a Semtech SX1261/SX1262 LoRa shield and deliver telemetry through a Kerlink Wirnet LoRaWAN gateway running ChirpStack.",
+      "category": "sample",
+      "status": "beta",
+      "release": null,
+      "languages": [
+        "C"
+      ],
+      "features": [
+        "gateway",
+        "lora",
+        "sensors"
+      ],
+      "stars": 0,
+      "updated": "2025-05-09T17:10:06Z",
+      "image": "https://saleshosted.z13.web.core.windows.net/images/boards/ren-wireless-placard.JPG",
+      "dashboards": [
+        "https://saleshosted.z13.web.core.windows.net/dashboard/avt-awspoc/aws-ggl-dash1.PNG"
+      ],
+      "photos": [
+        "https://raw.githubusercontent.com/avnet-iotconnect/iotc-lora-demos/master/img/IoTC-LoRa-eco.JPG",
+        "https://saleshosted.z13.web.core.windows.net/images/demos/lorawan.png",
+        "https://raw.githubusercontent.com/avnet-iotconnect/iotc-lora-demos/master/img/ra0e2-setup.jpg",
+        "https://raw.githubusercontent.com/avnet-iotconnect/iotc-lora-demos/master/img/ra2l1-setup.jpg"
+      ],
+      "models": [],
+      "described": true,
+      "hidden": false,
+      "id": "lorawan-sensor-monitoring::advantech-lora-sensors",
+      "boards": [
+        {
+          "slug": "advantech-lora-sensors",
+          "vendor": "Semtech",
+          "name": "Advantech WISE / EVA / LEO LoRaWAN Sensors & I/O",
+          "maker": "Advantech",
+          "integrator": "Advantech",
+          "partNumber": "ADVANTECH-LORA-SENSORS",
+          "imageLocal": "assets/boards/ADVANTECH-LORA-SENSORS.jpg"
+        }
+      ],
+      "board": {
+        "slug": "advantech-lora-sensors",
+        "vendor": "Semtech",
+        "name": "Advantech WISE / EVA / LEO LoRaWAN Sensors & I/O",
+        "maker": "Advantech",
+        "integrator": "Advantech",
+        "partNumber": "ADVANTECH-LORA-SENSORS",
+        "imageLocal": "assets/boards/ADVANTECH-LORA-SENSORS.jpg"
+      },
+      "manufacturers": [
+        "Semtech"
+      ],
+      "makers": [
+        "Advantech"
+      ]
+    },
+    {
+      "repo": "iotc-lora-demos",
+      "url": "https://github.com/avnet-iotconnect/iotc-lora-demos",
+      "displayName": "LoRaWAN Sensor Monitoring",
+      "description": "Onboard Renesas RA boards (FPB-RA0E1, FPB-RA0E2, FPB-RA2E1, EK-RA2L1) as LoRaWAN end-nodes that stream HS3001 temperature/humidity and sensor data to /IOTCONNECT. Precompiled demos pair each board with a Semtech SX1261/SX1262 LoRa shield and deliver telemetry through a Kerlink Wirnet LoRaWAN gateway running ChirpStack.",
+      "category": "sample",
+      "status": "beta",
+      "release": null,
+      "languages": [
+        "C"
+      ],
+      "features": [
+        "gateway",
+        "lora",
+        "sensors"
+      ],
+      "stars": 0,
+      "updated": "2025-05-09T17:10:06Z",
+      "image": "https://saleshosted.z13.web.core.windows.net/images/boards/ren-wireless-placard.JPG",
+      "dashboards": [
+        "https://saleshosted.z13.web.core.windows.net/dashboard/avt-awspoc/aws-ggl-dash1.PNG"
+      ],
+      "photos": [
+        "https://raw.githubusercontent.com/avnet-iotconnect/iotc-lora-demos/master/img/IoTC-LoRa-eco.JPG",
+        "https://saleshosted.z13.web.core.windows.net/images/demos/lorawan.png",
+        "https://raw.githubusercontent.com/avnet-iotconnect/iotc-lora-demos/master/img/ra0e2-setup.jpg",
+        "https://raw.githubusercontent.com/avnet-iotconnect/iotc-lora-demos/master/img/ra2l1-setup.jpg"
+      ],
+      "models": [],
+      "described": true,
+      "hidden": false,
+      "id": "lorawan-sensor-monitoring::ezurio-rs1xx",
+      "boards": [
+        {
+          "slug": "ezurio-rs1xx",
+          "vendor": "Semtech",
+          "name": "Ezurio Sentrius RS1xx / RS26x LoRaWAN Sensors",
+          "maker": "Ezurio",
+          "integrator": "Ezurio",
+          "partNumber": "EZURIO-RS1XX",
+          "imageLocal": "assets/boards/EZURIO-RS1XX.png"
+        }
+      ],
+      "board": {
+        "slug": "ezurio-rs1xx",
+        "vendor": "Semtech",
+        "name": "Ezurio Sentrius RS1xx / RS26x LoRaWAN Sensors",
+        "maker": "Ezurio",
+        "integrator": "Ezurio",
+        "partNumber": "EZURIO-RS1XX",
+        "imageLocal": "assets/boards/EZURIO-RS1XX.png"
+      },
+      "manufacturers": [
+        "Semtech"
+      ],
+      "makers": [
+        "Ezurio"
+      ]
+    },
+    {
+      "repo": "iotc-lora-demos",
+      "url": "https://github.com/avnet-iotconnect/iotc-lora-demos",
+      "displayName": "LoRaWAN Sensor Monitoring",
+      "description": "Onboard Renesas RA boards (FPB-RA0E1, FPB-RA0E2, FPB-RA2E1, EK-RA2L1) as LoRaWAN end-nodes that stream HS3001 temperature/humidity and sensor data to /IOTCONNECT. Precompiled demos pair each board with a Semtech SX1261/SX1262 LoRa shield and deliver telemetry through a Kerlink Wirnet LoRaWAN gateway running ChirpStack.",
+      "category": "sample",
+      "status": "beta",
+      "release": null,
+      "languages": [
+        "C"
+      ],
+      "features": [
+        "gateway",
+        "lora",
+        "sensors"
+      ],
+      "stars": 0,
+      "updated": "2025-05-09T17:10:06Z",
+      "image": "https://saleshosted.z13.web.core.windows.net/images/boards/ren-wireless-placard.JPG",
+      "dashboards": [
+        "https://saleshosted.z13.web.core.windows.net/dashboard/avt-awspoc/aws-ggl-dash1.PNG"
+      ],
+      "photos": [
+        "https://raw.githubusercontent.com/avnet-iotconnect/iotc-lora-demos/master/img/IoTC-LoRa-eco.JPG",
+        "https://saleshosted.z13.web.core.windows.net/images/demos/lorawan.png",
+        "https://raw.githubusercontent.com/avnet-iotconnect/iotc-lora-demos/master/img/ra0e2-setup.jpg",
+        "https://raw.githubusercontent.com/avnet-iotconnect/iotc-lora-demos/master/img/ra2l1-setup.jpg"
+      ],
+      "models": [],
+      "described": true,
+      "hidden": false,
+      "id": "lorawan-sensor-monitoring::seeed-sensecap",
+      "boards": [
+        {
+          "slug": "seeed-sensecap",
+          "vendor": "Semtech",
+          "name": "Seeed SenseCAP LoRaWAN Sensors & Trackers",
+          "maker": "Seeed Studio",
+          "integrator": "Seeed Studio",
+          "partNumber": "SEEED-SENSECAP",
+          "imageLocal": "assets/boards/SEEED-SENSECAP.png"
+        }
+      ],
+      "board": {
+        "slug": "seeed-sensecap",
+        "vendor": "Semtech",
+        "name": "Seeed SenseCAP LoRaWAN Sensors & Trackers",
+        "maker": "Seeed Studio",
+        "integrator": "Seeed Studio",
+        "partNumber": "SEEED-SENSECAP",
+        "imageLocal": "assets/boards/SEEED-SENSECAP.png"
+      },
+      "manufacturers": [
+        "Semtech"
+      ],
+      "makers": [
+        "Seeed Studio"
       ]
     },
     {
@@ -13035,7 +13525,7 @@
       "features": [
         "ble",
         "gateway",
-        "lorawan",
+        "lora",
         "modbus",
         "yocto"
       ],
@@ -13091,7 +13581,7 @@
       "features": [
         "ble",
         "gateway",
-        "lorawan",
+        "lora",
         "modbus",
         "yocto"
       ],
@@ -13147,7 +13637,7 @@
       "features": [
         "ble",
         "gateway",
-        "lorawan",
+        "lora",
         "modbus",
         "yocto"
       ],
@@ -13781,7 +14271,7 @@
       "features": [
         "chirpstack",
         "gateway",
-        "lorawan",
+        "lora",
         "yocto"
       ],
       "stars": 0,

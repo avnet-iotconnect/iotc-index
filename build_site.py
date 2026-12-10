@@ -21,7 +21,7 @@ TOKEN = os.environ.get("GITHUB_TOKEN", "")
 TOPIC_NORM = {
     "edge-ai": "edge-ai", "ev charging": "ev-charging", "fall_det": "fall-detection",
     "gesture_det": "gesture", "siren_det": "siren-detection", "human_activity": "human-activity",
-    "uavoperations": "uav", "enviro-sense": "sensors",
+    "uavoperations": "uav", "enviro-sense": "sensors", "lorawan": "lora",
 }
 # Topics dropped everywhere: every sample provides these, so they're noise as filters.
 DROP_TOPICS = {"telemetry", "commands", "ota", "twin"}

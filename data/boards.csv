@@ -38,13 +38,13 @@ Renesas,DA16200 Ultra Low Power Wi-Fi Pmod Module Evaluation Board,US159-DA16200
 Renesas,DA16600 Ultra Low Power Wi-Fi and Bluetooth Low Energy Combo Pmod Module Evaluation Board,US159-DA16600EVZ,US159-DA16600EVZ.png,US159-DA16600EVZ.jpg,https://www.renesas.com/en/products/da16600mod,yes,no,AWS Qual,yes,Renesas
 Renesas,"Development Kit, DA 16200, 2.4GHz Wireless Communication",DA16600MOD-DEVKT,DA16600MOD-DEVKT.png,DA16600MOD-DEVKT.jpg,https://www.renesas.com/en/design-resources/boards-kits/da16600mod-devkt,no,no,,yes,Renesas
 Renesas,"Development Kit, DA16200, Wireless Communication, WiFi with IOT",DA16200MOD-DEVKT,DA16200MOD-DEVKT.png,DA16200MOD-DEVKT.jpg,https://www.renesas.com/en/design-resources/boards-kits/da16200mod-devkt#overview,yes,no,AWS Qual,yes,Renesas
-Renesas,Evaluation Kit for RA2L1 MCU Group,EK-RA2L1,EK-RA2L1.png,,https://www.renesas.com/en/design-resources/boards-kits/ek-ra2l1,no,no,,yes,Renesas
+Renesas,Evaluation Kit for RA2L1 MCU Group,EK-RA2L1,EK-RA2L1.png,,https://www.renesas.com/en/design-resources/boards-kits/ek-ra2l1,no,no,"lora,lorawan",yes,Renesas
 Renesas,Evaluation Kit for RA6M4 MCU Group,EK-RA6M4,EK-RA6M4.png,EK-RA6M4.jpg,https://www.renesas.com/en/products/ra6m4?srsltid=AfmBOoo9q-X5EQu2KKwQ3p2bwF1KRzc_zKRS7gJJB84bXurgF4pSIVKH,yes,no,AWS Qual,yes,Renesas
 Renesas,Evaluation Kit for RA8M1 MCU Group,EK-RA8M1,EK-RA8M1.png,EK-RA8M1.jpg,https://www.renesas.com/en/products/ra8m1,yes,no,AWS Qual,yes,Renesas
-Renesas,Fast Prototyping Board for RA0E2 MCU Group,FPB-RA0E2,FPB-RA0E2.png,,https://www.renesas.com/en/design-resources/boards-kits/fpb-ra0e2,no,no,,yes,Renesas
-Renesas,Fast Prototyping Board for RA2E1 MCU Group,FPB-RA2E1,FPB-RA2E1.png,,https://www.renesas.com/en/design-resources/boards-kits/fpb-ra2e1,no,no,,yes,Renesas
-Renesas,RA0E1 Fast Prototyping Board,FPB-RA0E1,FPB-RA0E1.png,,https://www.renesas.com/en/design-resources/boards-kits/fpb-ra0e1,no,no,,yes,Renesas
-STMicroelectronics,Astra Module,STEVAL-ASTRA1B,STEVAL-ASTRA1B.png,STEVAL-ASTRA1B.jpg,https://www.st.com/en/evaluation-tools/steval-astra1b.html,no,no,,yes,STMicroelectronics
+Renesas,Fast Prototyping Board for RA0E2 MCU Group,FPB-RA0E2,FPB-RA0E2.png,,https://www.renesas.com/en/design-resources/boards-kits/fpb-ra0e2,no,no,"lora,lorawan",yes,Renesas
+Renesas,Fast Prototyping Board for RA2E1 MCU Group,FPB-RA2E1,FPB-RA2E1.png,,https://www.renesas.com/en/design-resources/boards-kits/fpb-ra2e1,no,no,"lora,lorawan",yes,Renesas
+Renesas,RA0E1 Fast Prototyping Board,FPB-RA0E1,FPB-RA0E1.png,,https://www.renesas.com/en/design-resources/boards-kits/fpb-ra0e1,no,no,"lora,lorawan",yes,Renesas
+STMicroelectronics,Astra Module,STEVAL-ASTRA1B,STEVAL-ASTRA1B.png,STEVAL-ASTRA1B.jpg,https://www.st.com/en/evaluation-tools/steval-astra1b.html,no,no,"lora,lorawan",yes,STMicroelectronics
 STMicroelectronics,Proteus,STEVAL-PROTEUS1,STEVAL-PROTEUS1.png,proteus.jpg,https://www.st.com/en/evaluation-tools/steval-proteus1.html,no,no,,yes,STMicroelectronics
 STMicroelectronics,STM32 Nucleo-144 development board with STM32H755ZI MCU,NUCLEO-H755ZI-Q,NUCLEO-H755ZI-Q.png,,https://www.st.com/en/evaluation-tools/nucleo-h755zi-q.html,yes,no,,yes,STMicroelectronics
 STMicroelectronics,STM32H5 Discovery Kit,STM32H573I-DK,stm32h573DK.png,STM32H5.jpg,https://www.st.com/en/evaluation-tools/stm32h573i-dk.html,no,no,,yes,STMicroelectronics
@@ -55,7 +55,7 @@ STMicroelectronics,STM32MP2 Discovery Kit,STM32MP257F-DK,STM32MP257F-DK.png,STM3
 STMicroelectronics,STM32MP2 Evaluation Board,STM32MP257F-EV1,STM32MP257F-EV1.png,STM32MP257F-EV1.jpg,https://wiki.st.com/stm32mpu/wiki/Getting_started/STM32MP2_boards,yes,yes,Greengrass,yes,STMicroelectronics
 STMicroelectronics,STM32N6 Discovery Kit,STM32N6570-DK,STM32N6570-DK.png,STM32N6570-DK.jpg,https://www.st.com/en/evaluation-tools/stm32n6570-dk.html,yes,no,,yes,STMicroelectronics
 STMicroelectronics,STM32U5 Discovery Kit,B-U585I-IOT02A,B-U585I-IOT02A.png,STM32U5.jpg,https://www.st.com/en/evaluation-tools/b-u585i-iot02a.html,yes,no,AWS Qual,yes,STMicroelectronics
-STMicroelectronics,STM32WL55JC Nucleo-64 for LPWAN,NUCLEO-WL55JC,NUCLEO-WL55JC1.png,,https://www.st.com/en/evaluation-tools/nucleo-wl55jc.html,no,no,,yes,STMicroelectronics
+STMicroelectronics,STM32WL55JC Nucleo-64 for LPWAN,NUCLEO-WL55JC,NUCLEO-WL55JC1.png,,https://www.st.com/en/evaluation-tools/nucleo-wl55jc.html,no,no,"lora,lorawan",yes,STMicroelectronics
 STMicroelectronics,SensorTile.box PRO,STEVAL-MKBOXPRO,STEVAL-MKBOXPRO.png,SensorTilebox-PRO.jpg,https://www.st.com/en/evaluation-tools/steval-mkboxpro.html,no,no,,yes,STMicroelectronics
 Seeed Studio,reComputer J2021 - Edge AI Computer with NVIDIA® Jetson Xavier™ NX 8GB,SEEED-j2021,SEEED-j2021.png,,https://www.seeedstudio.com/reComputer-J2021-p-5438.html?srsltid=AfmBOoqBZskE6NmMEQJpHBTTkDxX9rWng3fbPMfN3jW2FyRzUayqdm9t,no,no,,yes,NVIDIA
 Tria / AMD,VE2302 Development Kit,AES-VE2302-DK-G,VE2302_Development_Kit.png,,https://www.tria-technologies.com/product/ve2302-development-kit/,no,no,,yes,AMD
@@ -106,3 +106,8 @@ MultiTech,MultiTech Conduit AP Access Point (MTCAP3),MTCAP3,,MTCAP3.png,https://
 MultiTech,MultiTech Conduit Programmable Gateway (MTCDT),MTCDT,,MTCDT.png,https://multitech.com/all-products/cellular/cellular-gateways/multitech-conduit/,no,no,"lora,lorawan,gateway",yes,Semtech
 Ezurio,Sentrius RG191 LoRaWAN Gateway,RG191,,RG191.png,https://www.ezurio.com/iot-devices/lorawan-iot-devices/sentrius-rg1xx-lorawan-gateway-wi-fi-ethernet-optional-lte-us-only,no,no,"lora,lorawan,gateway,wifi",yes,Semtech
 Advantech,WISE-6610 Industrial LoRaWAN Gateway,WISE-6610,,WISE-6610.png,https://buy.advantech.com/Industrial-LoRaWAN-Gateway-w-915Hz-WISE-6610-NB/WISE-6610-NB/model-WISE-6610-NB.htm,no,no,"lora,lorawan,gateway",yes,Semtech
+TE Connectivity,TE 8911N / 6911N / 5911N LoRaWAN Sensors,TE-LORA-SENSORS,,TE-LORA-SENSORS.jpg,https://www.te.com/en/product-20023687-80.html,no,no,"lora,lorawan,sensors",yes,Semtech
+MultiTech,MultiTech RBS301 / 304 / 306 LoRaWAN Sensors,MULTITECH-RBS,,MULTITECH-RBS.png,https://multitech.com/all-products/lorawan-devices/,no,no,"lora,lorawan,sensors",yes,Semtech
+Advantech,Advantech WISE / EVA / LEO LoRaWAN Sensors & I/O,ADVANTECH-LORA-SENSORS,,ADVANTECH-LORA-SENSORS.jpg,https://www.advantech.com/en-us/products/b7e2306f-d561-4ca9-b0e3-33f7057e185f/wise-2410/mod_25018dc7-355c-40b4-bf9b-c93f6c73f1a0,no,no,"lora,lorawan,sensors",yes,Semtech
+Ezurio,Ezurio Sentrius RS1xx / RS26x LoRaWAN Sensors,EZURIO-RS1XX,,EZURIO-RS1XX.png,https://www.ezurio.com/part/455-0001,no,no,"lora,lorawan,sensors",yes,Semtech
+Seeed Studio,Seeed SenseCAP LoRaWAN Sensors & Trackers,SEEED-SENSECAP,,SEEED-SENSECAP.png,https://www.seeedstudio.com/SenseCAP-S2103-LoRaWAN-CO2-Temperature-and-Humidity-Sensor-p-5356.html,no,no,"lora,lorawan,sensors",yes,Semtech

@@ -260,3 +260,18 @@ RG191,board,quickstart,LoRaWAN Gateway Onboarding Guide,https://github.com/avnet
 WISE-6610,board,buy,Buy WISE-6610 on Advantech,https://buy.advantech.com/Industrial-LoRaWAN-Gateway-w-915Hz-WISE-6610-NB/WISE-6610-NB/model-WISE-6610-NB.htm
 WISE-6610,board,quickstart,LoRaWAN Gateway Onboarding Guide,https://github.com/avnet-iotconnect/iotc-lora-demos/blob/master/docs/iotc-gateway-onboard.md
 WIRNET-ISTATION,board,quickstart,LoRaWAN Gateway Onboarding Guide,https://github.com/avnet-iotconnect/iotc-lora-demos/blob/master/docs/iotc-gateway-onboard.md
+TE-LORA-SENSORS,board,buy,Buy TE LoRaWAN Sensors on Avnet,https://www.avnet.com/americas/product/te-connectivity/20023687-80/evolve-65905190/
+TE-LORA-SENSORS,board,quickstart,LoRaWAN Device Onboarding Guide,https://github.com/avnet-iotconnect/iotc-lora-demos/blob/master/docs/iotc-lora-device-onboard.md
+TE-LORA-SENSORS,board,doc,Avnet/Newark LoRaWAN Sensor List (CSV),https://github.com/avnet-iotconnect/iotc-lora-demos/blob/master/docs/lora-sensors-avnet-newark.csv
+MULTITECH-RBS,board,buy,Buy MultiTech Sensors on Avnet,https://www.avnet.com/americas/product/multi-tech-systems/rbs304-1-us/evolve-114997061/
+MULTITECH-RBS,board,quickstart,LoRaWAN Device Onboarding Guide,https://github.com/avnet-iotconnect/iotc-lora-demos/blob/master/docs/iotc-lora-device-onboard.md
+MULTITECH-RBS,board,doc,Avnet/Newark LoRaWAN Sensor List (CSV),https://github.com/avnet-iotconnect/iotc-lora-demos/blob/master/docs/lora-sensors-avnet-newark.csv
+ADVANTECH-LORA-SENSORS,board,buy,Buy WISE-2410 on Newark,https://www.newark.com/advantech/wise-2410-nb/sensor/dp/59AJ7844
+ADVANTECH-LORA-SENSORS,board,quickstart,LoRaWAN Device Onboarding Guide,https://github.com/avnet-iotconnect/iotc-lora-demos/blob/master/docs/iotc-lora-device-onboard.md
+ADVANTECH-LORA-SENSORS,board,doc,Avnet/Newark LoRaWAN Sensor List (CSV),https://github.com/avnet-iotconnect/iotc-lora-demos/blob/master/docs/lora-sensors-avnet-newark.csv
+EZURIO-RS1XX,board,buy,Buy RS1xx on Newark,https://www.newark.com/laird/455-0001/wireless-sensor-temp-humidity/dp/49AC5646
+EZURIO-RS1XX,board,quickstart,LoRaWAN Device Onboarding Guide,https://github.com/avnet-iotconnect/iotc-lora-demos/blob/master/docs/iotc-lora-device-onboard.md
+EZURIO-RS1XX,board,doc,Avnet/Newark LoRaWAN Sensor List (CSV),https://github.com/avnet-iotconnect/iotc-lora-demos/blob/master/docs/lora-sensors-avnet-newark.csv
+SEEED-SENSECAP,board,buy,Buy on Seeed Studio,https://www.seeedstudio.com/SenseCAP-S2103-LoRaWAN-CO2-Temperature-and-Humidity-Sensor-p-5356.html
+SEEED-SENSECAP,board,quickstart,LoRaWAN Device Onboarding Guide,https://github.com/avnet-iotconnect/iotc-lora-demos/blob/master/docs/iotc-lora-device-onboard.md
+SEEED-SENSECAP,board,doc,Avnet/Newark LoRaWAN Sensor List (CSV),https://github.com/avnet-iotconnect/iotc-lora-demos/blob/master/docs/lora-sensors-avnet-newark.csv
