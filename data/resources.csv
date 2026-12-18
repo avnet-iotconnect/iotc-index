@@ -438,3 +438,20 @@ OTHER-LORA-SENSORS,board,sensor,"Vantron LoRaWAN wireless sensor (VT-SNS-LORA) �
 OTHER-LORA-SENSORS,board,sensor,"Semtech LoRa Edge Tracker Reference Design (LR1110TRK1CKS) — Location tracker, US915",https://www.semtech.com/products/wireless-rf/lora-edge/lr1110trk1cks
 OTHER-LORA-SENSORS,board,sensor,"Semtech LoRa Edge Tracker Reference Design (LR1110TRK1BKS) — Location tracker, EU868",https://www.semtech.com/products/wireless-rf/lora-edge/lr1110trk1bks
 OTHER-LORA-SENSORS,board,sensor,"ST LoRa IoT tracker (STEVAL-STRKT01) — GNSS, motion, humidity/temperature, pressure, EU868 / US915 [NRND]",https://www.st.com/en/evaluation-tools/steval-strkt01.html
+AFX00002,board,buy,Buy AFX00002 on Avnet,https://www.avnet.com/americas/product/arduino/afx00002/evolve-66781774/
+AFX00002,board,quickstart,Arduino Opta WiFi QuickStart (prebuilt firmware),https://github.com/avnet-iotconnect/arduino-opta-demo/blob/main/QUICKSTART.md
+AFX00002,board,developer,Developer Guide — build the Zephyr firmware from source,https://github.com/avnet-iotconnect/arduino-opta-demo/blob/main/DEVELOPER_GUIDE.md
+AFX00002,board,doc,Arduino Opta Device Template (JSON) for /IOTCONNECT,https://github.com/avnet-iotconnect/arduino-opta-demo/blob/main/templates/opta-device-template.json
+AFX00002,board,doc,Arduino Opta Dashboard Template (JSON),https://github.com/avnet-iotconnect/arduino-opta-demo/blob/main/dashboard/arduino-opta_dashboard_export.json
+AFX00002,board,doc,GitHub Repository Root,https://github.com/avnet-iotconnect/arduino-opta-demo
+ICAM-540-30W,board,buy,Buy ICAM-540-30W on Avnet,https://www.avnet.com/americas/product/advantech/icam-540-30w/evolve-307241125/
+ICAM-540-30W,board,quickstart,/IOTCONNECT Snap QuickStart — DeepStream MQTT bridge,https://github.com/avnet-iotconnect/iotc-python-lite-snap-examples/tree/main/examples/advantech-icam540
+ICAM-540-30W,board,demo,Vision Arena — DeepStream multi-stream analytics,https://github.com/avnet-iotconnect/iotc-python-lite-snap-examples/tree/main/examples/advantech-icam540-vision-arena
+ICAM-540-30W,board,demo,Ask the Camera — on-device VLM with live video,https://github.com/avnet-iotconnect/iotc-python-lite-snap-examples/tree/main/examples/advantech-icam540/ask-the-camera
+ICAM-540-30W,board,doc,ICAM-540 Industrial AI Camera Datasheet (Advantech),https://advdownload.advantech.com/productfile/PIS/ICAM-540/file/ICAM-540-Industrial-AI-Camera_DS%28091224%2920240912092503.pdf
+BB-400,board,buy,Buy BB-400 on Newark,https://www.newark.com/brainboxes/bb-400/industrial-edge-controller-10/dp/94AC8719
+BB-400,board,quickstart,/IOTCONNECT Snap — Smart Asset Monitoring guide for the BB-400,https://github.com/avnet-iotconnect/iotc-python-lite-snap-examples/tree/main/examples/brainboxes-bb400
+BB-400,board,doc,KPI & Sensor Integration Guide (ED-549 / BB-400),https://github.com/avnet-iotconnect/iotc-python-lite-snap-examples/blob/main/examples/brainboxes-bb400/kpi_sensor_integration_guide.md
+CURIOSITY-PIC64GX1000-KIT,board,quickstart,"/IOTCONNECT Snap QuickStart (Ubuntu 24.04, prebuilt image)",https://github.com/avnet-iotconnect/iotc-python-lite-snap-examples/blob/main/examples/microchip-curiosity-pic64gx1000/QUICKSTART.md
+CURIOSITY-PIC64GX1000-KIT,board,developer,"Snap Developer Guide — socket protocol, services and OTA",https://github.com/avnet-iotconnect/iotc-python-lite-snap-examples/blob/main/examples/microchip-curiosity-pic64gx1000/DEVELOPER_GUIDE.md
+CURIOSITY-PIC64GX1000-KIT,board,doc,Snap Demo Operator Guide — running the camera and inference demo,https://github.com/avnet-iotconnect/iotc-python-lite-snap-examples/blob/main/examples/microchip-curiosity-pic64gx1000/OPERATOR_GUIDE.md

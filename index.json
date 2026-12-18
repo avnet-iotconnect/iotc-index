@@ -1,6 +1,6 @@
 {
   "org": "avnet-iotconnect",
-  "generated": "2026-12-10T21:45:14Z",
+  "generated": "2026-12-18T04:10:41Z",
   "pagesUrl": "https://avnet-iotconnect.github.io/iotc-index/",
   "imageBase": "https://saleshosted.z13.web.core.windows.net/images/boards/",
   "imageLocalBase": "assets/boards/",
@@ -36,7 +36,7 @@
       "logo": null,
       "info": null,
       "boards": 2,
-      "listings": 9
+      "listings": 10
     },
     {
       "name": "Espressif",
@@ -68,7 +68,7 @@
       "logo": "assets/brand/microchip-logo.png",
       "info": "https://www.avnet.com/iotconnect/microchip",
       "boards": 13,
-      "listings": 34
+      "listings": 35
     },
     {
       "name": "NVIDIA",
@@ -76,7 +76,7 @@
       "logo": "assets/brand/nvidia-logo.svg",
       "info": null,
       "boards": 6,
-      "listings": 7
+      "listings": 10
     },
     {
       "name": "NXP",
@@ -123,8 +123,8 @@
       "slug": "stmicroelectronics",
       "logo": "assets/brand/st-logo.png",
       "info": "https://www.avnet.com/iotconnect/st",
-      "boards": 16,
-      "listings": 58
+      "boards": 17,
+      "listings": 59
     },
     {
       "name": "Semtech",
@@ -343,30 +343,30 @@
     "topics": [
       {
         "tag": "edge-ai",
-        "count": 86
-      },
-      {
-        "tag": "sensors",
-        "count": 50
+        "count": 91
       },
       {
         "tag": "vision",
-        "count": 50
+        "count": 55
+      },
+      {
+        "tag": "sensors",
+        "count": 52
       },
       {
         "tag": "gateway",
-        "count": 45
+        "count": 46
       },
       {
         "tag": "zephyr",
-        "count": 29
-      },
-      {
-        "tag": "ai",
-        "count": 26
+        "count": 30
       },
       {
         "tag": "mcu",
+        "count": 27
+      },
+      {
+        "tag": "ai",
         "count": 26
       },
       {
@@ -387,7 +387,7 @@
       },
       {
         "tag": "kvs",
-        "count": 17
+        "count": 18
       },
       {
         "tag": "ble",
@@ -395,7 +395,7 @@
       },
       {
         "tag": "mpu",
-        "count": 15
+        "count": 16
       },
       {
         "tag": "video",
@@ -418,6 +418,10 @@
         "count": 12
       },
       {
+        "tag": "webrtc",
+        "count": 12
+      },
+      {
         "tag": "yocto",
         "count": 12
       },
@@ -426,15 +430,15 @@
         "count": 11
       },
       {
-        "tag": "webrtc",
+        "tag": "industrial",
         "count": 11
       },
       {
-        "tag": "industrial",
+        "tag": "secure-element",
         "count": 9
       },
       {
-        "tag": "secure-element",
+        "tag": "snap",
         "count": 9
       },
       {
@@ -442,7 +446,15 @@
         "count": 8
       },
       {
+        "tag": "x509",
+        "count": 8
+      },
+      {
         "tag": "at-commands",
+        "count": 7
+      },
+      {
+        "tag": "clicks",
         "count": 7
       },
       {
@@ -454,16 +466,8 @@
         "count": 7
       },
       {
-        "tag": "x509",
-        "count": 7
-      },
-      {
-        "tag": "clicks",
-        "count": 6
-      },
-      {
         "tag": "vlm",
-        "count": 6
+        "count": 7
       },
       {
         "tag": "anomaly-detection",
@@ -471,6 +475,10 @@
       },
       {
         "tag": "cellular",
+        "count": 5
+      },
+      {
+        "tag": "object-detection",
         "count": 5
       },
       {
@@ -510,10 +518,6 @@
         "count": 3
       },
       {
-        "tag": "snap",
-        "count": 3
-      },
-      {
         "tag": "wifi-provisioning",
         "count": 3
       },
@@ -535,10 +539,6 @@
       },
       {
         "tag": "mlops",
-        "count": 2
-      },
-      {
-        "tag": "object-detection",
         "count": 2
       },
       {
@@ -681,6 +681,15 @@
         "count": 13
       },
       {
+        "model": "yolov8",
+        "name": "YOLOv8 (Ultralytics)",
+        "task": "object detection",
+        "framework": "ONNX / TFLite / Hexagon NPU",
+        "vendor": "Ultralytics",
+        "link": "https://docs.ultralytics.com",
+        "count": 7
+      },
+      {
         "model": "polarfire-tinyml",
         "name": "PolarFire SoC TinyML NN",
         "task": "neural-net classification (FPGA-accelerated)",
@@ -696,15 +705,6 @@
         "framework": "X-CUBE-AI / X-LINUX-AI",
         "vendor": "STMicroelectronics",
         "link": "https://github.com/STMicroelectronics/stm32ai-modelzoo",
-        "count": 6
-      },
-      {
-        "model": "yolov8",
-        "name": "YOLOv8 (Ultralytics)",
-        "task": "object detection",
-        "framework": "ONNX / TFLite / Hexagon NPU",
-        "vendor": "Ultralytics",
-        "link": "https://docs.ultralytics.com",
         "count": 6
       },
       {
@@ -816,6 +816,15 @@
         "count": 2
       },
       {
+        "model": "peoplenet",
+        "name": "NVIDIA PeopleNet (TAO)",
+        "task": "people detection & tracking",
+        "framework": "DeepStream / TensorRT",
+        "vendor": "NVIDIA",
+        "link": "https://catalog.ngc.nvidia.com/orgs/nvidia/teams/tao/models/peoplenet",
+        "count": 2
+      },
+      {
         "model": "cnn-occupancy",
         "name": "CNN Vehicle-Occupancy",
         "task": "object detection",
@@ -849,6 +858,15 @@
         "framework": "OpenVINO (Intel iGPU)",
         "vendor": "Alibaba",
         "link": "https://huggingface.co/Qwen",
+        "count": 1
+      },
+      {
+        "model": "qwen3-vl",
+        "name": "Qwen3-VL 2B",
+        "task": "vision-language model (VLM)",
+        "framework": "Ollama (Jetson Orin GPU)",
+        "vendor": "Alibaba",
+        "link": "https://ollama.com/library/qwen3-vl",
         "count": 1
       },
       {
@@ -1146,6 +1164,58 @@
         "listings": 0
       },
       {
+        "slug": "afx00002",
+        "vendor": "STMicroelectronics",
+        "name": "Arduino Opta WiFi",
+        "partNumber": "AFX00002",
+        "image": "https://raw.githubusercontent.com/avnet-iotconnect/arduino-opta-demo/main/media/opta-wifi.jpg",
+        "imageLocal": null,
+        "link": "https://docs.arduino.cc/hardware/opta/",
+        "buy": "https://www.avnet.com/americas/product/arduino/afx00002/evolve-66781774/",
+        "qualifications": [],
+        "tags": [
+          "mcu",
+          "plc",
+          "ethernet",
+          "industrial"
+        ],
+        "resources": [
+          {
+            "kind": "buy",
+            "title": "Buy AFX00002 on Avnet",
+            "url": "https://www.avnet.com/americas/product/arduino/afx00002/evolve-66781774/"
+          },
+          {
+            "kind": "quickstart",
+            "title": "Arduino Opta WiFi QuickStart (prebuilt firmware)",
+            "url": "https://github.com/avnet-iotconnect/arduino-opta-demo/blob/main/QUICKSTART.md"
+          },
+          {
+            "kind": "developer",
+            "title": "Developer Guide — build the Zephyr firmware from source",
+            "url": "https://github.com/avnet-iotconnect/arduino-opta-demo/blob/main/DEVELOPER_GUIDE.md"
+          },
+          {
+            "kind": "doc",
+            "title": "Arduino Opta Device Template (JSON) for /IOTCONNECT",
+            "url": "https://github.com/avnet-iotconnect/arduino-opta-demo/blob/main/templates/opta-device-template.json"
+          },
+          {
+            "kind": "doc",
+            "title": "Arduino Opta Dashboard Template (JSON)",
+            "url": "https://github.com/avnet-iotconnect/arduino-opta-demo/blob/main/dashboard/arduino-opta_dashboard_export.json"
+          },
+          {
+            "kind": "doc",
+            "title": "GitHub Repository Root",
+            "url": "https://github.com/avnet-iotconnect/arduino-opta-demo"
+          }
+        ],
+        "integrator": "Arduino",
+        "maker": "Arduino",
+        "listings": 1
+      },
+      {
         "slug": "abx00074",
         "vendor": "Renesas",
         "name": "Arduino PRO Portenta C33",
@@ -1315,13 +1385,29 @@
         "image": null,
         "imageLocal": "assets/boards/BB-400.jpg",
         "link": "https://www.brainboxes.com/product/industrial-edge-controller/bb-400",
-        "buy": null,
+        "buy": "https://www.newark.com/brainboxes/bb-400/industrial-edge-controller-10/dp/94AC8719",
         "qualifications": [],
         "tags": [],
-        "resources": [],
+        "resources": [
+          {
+            "kind": "buy",
+            "title": "Buy BB-400 on Newark",
+            "url": "https://www.newark.com/brainboxes/bb-400/industrial-edge-controller-10/dp/94AC8719"
+          },
+          {
+            "kind": "quickstart",
+            "title": "/IOTCONNECT Snap — Smart Asset Monitoring guide for the BB-400",
+            "url": "https://github.com/avnet-iotconnect/iotc-python-lite-snap-examples/tree/main/examples/brainboxes-bb400"
+          },
+          {
+            "kind": "doc",
+            "title": "KPI & Sensor Integration Guide (ED-549 / BB-400)",
+            "url": "https://github.com/avnet-iotconnect/iotc-python-lite-snap-examples/blob/main/examples/brainboxes-bb400/kpi_sensor_integration_guide.md"
+          }
+        ],
         "integrator": "Brainboxes",
         "maker": "Brainboxes",
-        "listings": 1
+        "listings": 2
       },
       {
         "slug": "ck-rk65n",
@@ -1629,15 +1715,41 @@
         "image": "https://apn-portal.my.salesforce.com/servlet/servlet.ImageServer?id=015aq000000IvZJAA0&oid=00DE0000000c48tMAA",
         "imageLocal": null,
         "link": "https://www.advantech.com/en-us/products/edge-ai-camera/sub_d51faf9f-1457-4702-93f7-f613d7b1460e",
-        "buy": null,
+        "buy": "https://www.avnet.com/americas/product/advantech/icam-540-30w/evolve-307241125/",
         "qualifications": [],
         "tags": [
           "Greengrass"
         ],
-        "resources": [],
+        "resources": [
+          {
+            "kind": "buy",
+            "title": "Buy ICAM-540-30W on Avnet",
+            "url": "https://www.avnet.com/americas/product/advantech/icam-540-30w/evolve-307241125/"
+          },
+          {
+            "kind": "quickstart",
+            "title": "/IOTCONNECT Snap QuickStart — DeepStream MQTT bridge",
+            "url": "https://github.com/avnet-iotconnect/iotc-python-lite-snap-examples/tree/main/examples/advantech-icam540"
+          },
+          {
+            "kind": "demo",
+            "title": "Vision Arena — DeepStream multi-stream analytics",
+            "url": "https://github.com/avnet-iotconnect/iotc-python-lite-snap-examples/tree/main/examples/advantech-icam540-vision-arena"
+          },
+          {
+            "kind": "demo",
+            "title": "Ask the Camera — on-device VLM with live video",
+            "url": "https://github.com/avnet-iotconnect/iotc-python-lite-snap-examples/tree/main/examples/advantech-icam540/ask-the-camera"
+          },
+          {
+            "kind": "doc",
+            "title": "ICAM-540 Industrial AI Camera Datasheet (Advantech)",
+            "url": "https://advdownload.advantech.com/productfile/PIS/ICAM-540/file/ICAM-540-Industrial-AI-Camera_DS%28091224%2920240912092503.pdf"
+          }
+        ],
         "integrator": "Advantech",
         "maker": "Advantech",
-        "listings": 2
+        "listings": 5
       },
       {
         "slug": "rtk7wka6w1s04000bk",
@@ -3163,11 +3275,26 @@
             "kind": "quickstart",
             "title": "PIC64GX1000 QuickStart Guide",
             "url": "https://github.com/avnet-iotconnect/iotc-python-lite-sdk-demos/tree/main/microchip-pic64gx1000"
+          },
+          {
+            "kind": "quickstart",
+            "title": "/IOTCONNECT Snap QuickStart (Ubuntu 24.04, prebuilt image)",
+            "url": "https://github.com/avnet-iotconnect/iotc-python-lite-snap-examples/blob/main/examples/microchip-curiosity-pic64gx1000/QUICKSTART.md"
+          },
+          {
+            "kind": "developer",
+            "title": "Snap Developer Guide — socket protocol, services and OTA",
+            "url": "https://github.com/avnet-iotconnect/iotc-python-lite-snap-examples/blob/main/examples/microchip-curiosity-pic64gx1000/DEVELOPER_GUIDE.md"
+          },
+          {
+            "kind": "doc",
+            "title": "Snap Demo Operator Guide — running the camera and inference demo",
+            "url": "https://github.com/avnet-iotconnect/iotc-python-lite-snap-examples/blob/main/examples/microchip-curiosity-pic64gx1000/OPERATOR_GUIDE.md"
           }
         ],
         "integrator": "Microchip",
         "maker": "Microchip",
-        "listings": 2
+        "listings": 3
       },
       {
         "slug": "mpfs-disco-kit",
@@ -5199,15 +5326,15 @@
     ]
   },
   "counts": {
-    "total": 254,
+    "total": 261,
     "manufacturers": 17,
-    "boards": 113,
+    "boards": 114,
     "sdks": 28,
     "tools": 6,
-    "examples": 220,
-    "models": 26,
-    "guides": 106,
-    "demos": 13,
+    "examples": 227,
+    "models": 28,
+    "guides": 112,
+    "demos": 15,
     "partners": 9
   },
   "repos": [
@@ -19031,6 +19158,402 @@
       },
       "manufacturers": [
         "Qualcomm"
+      ],
+      "makers": [
+        "Arduino"
+      ]
+    },
+    {
+      "repo": "iotc-python-lite-snap-examples",
+      "url": "https://github.com/avnet-iotconnect/iotc-python-lite-snap-examples/tree/main/examples/advantech-icam540",
+      "displayName": "iCAM-540 — DeepStream People Detection (Snap)",
+      "description": "Turns the stock DeepStream pipeline on the Advantech iCAM-540 industrial AI camera into an /IOTCONNECT device with no SDK code: PeopleNet detections leave DeepStream over MQTT and a small bridge forwards them into the /IOTCONNECT snap socket. An always-on agent adds Jetson performance telemetry and lets cloud commands control the pipeline.",
+      "category": "sample",
+      "status": "beta",
+      "release": null,
+      "languages": [
+        "Python"
+      ],
+      "features": [
+        "edge-ai",
+        "object-detection",
+        "snap",
+        "vision"
+      ],
+      "stars": 1,
+      "updated": "2026-08-09T01:15:36Z",
+      "image": null,
+      "dashboards": [],
+      "photos": [],
+      "models": [
+        {
+          "slug": "peoplenet",
+          "name": "NVIDIA PeopleNet (TAO)",
+          "task": "people detection & tracking",
+          "framework": "DeepStream / TensorRT",
+          "vendor": "NVIDIA",
+          "link": "https://catalog.ngc.nvidia.com/orgs/nvidia/teams/tao/models/peoplenet"
+        }
+      ],
+      "described": true,
+      "hidden": false,
+      "id": "icam-540-deepstream-people-detection-snap",
+      "boards": [
+        {
+          "slug": "icam-540-30w",
+          "vendor": "NVIDIA",
+          "name": "Edge AI Camera",
+          "maker": "Advantech",
+          "integrator": "Advantech",
+          "partNumber": "ICAM-540-30W",
+          "image": "https://apn-portal.my.salesforce.com/servlet/servlet.ImageServer?id=015aq000000IvZJAA0&oid=00DE0000000c48tMAA"
+        }
+      ],
+      "board": {
+        "slug": "icam-540-30w",
+        "vendor": "NVIDIA",
+        "name": "Edge AI Camera",
+        "maker": "Advantech",
+        "integrator": "Advantech",
+        "partNumber": "ICAM-540-30W",
+        "image": "https://apn-portal.my.salesforce.com/servlet/servlet.ImageServer?id=015aq000000IvZJAA0&oid=00DE0000000c48tMAA"
+      },
+      "manufacturers": [
+        "NVIDIA"
+      ],
+      "makers": [
+        "Advantech"
+      ]
+    },
+    {
+      "repo": "iotc-python-lite-snap-examples",
+      "url": "https://github.com/avnet-iotconnect/iotc-python-lite-snap-examples/tree/main/examples/advantech-icam540/ask-the-camera",
+      "displayName": "iCAM-540 — Ask the Camera (On-Device VLM)",
+      "description": "A 2-billion-parameter vision-language model runs on the iCAM-540's Jetson Orin NX, describes the scene every few seconds and publishes the narration to /IOTCONNECT. From the cloud you ask free-text questions and set plain-English alert rules, live video reaches the portal over Kinesis Video Streams WebRTC, and a companion web page built only on the /IOTCONNECT REST API shows the picture, the answers and the day's timeline.",
+      "category": "sample",
+      "status": "beta",
+      "release": null,
+      "languages": [
+        "Python"
+      ],
+      "features": [
+        "edge-ai",
+        "kvs",
+        "snap",
+        "vision",
+        "vlm",
+        "webrtc"
+      ],
+      "stars": 1,
+      "updated": "2026-08-09T01:15:36Z",
+      "image": null,
+      "dashboards": [],
+      "photos": [
+        "https://raw.githubusercontent.com/avnet-iotconnect/iotc-python-lite-snap-examples/main/examples/advantech-icam540/ask-the-camera/media/shot_booth.png",
+        "https://raw.githubusercontent.com/avnet-iotconnect/iotc-python-lite-snap-examples/main/examples/advantech-icam540/ask-the-camera/media/shot_liveview.png"
+      ],
+      "models": [
+        {
+          "slug": "qwen3-vl",
+          "name": "Qwen3-VL 2B",
+          "task": "vision-language model (VLM)",
+          "framework": "Ollama (Jetson Orin GPU)",
+          "vendor": "Alibaba",
+          "link": "https://ollama.com/library/qwen3-vl"
+        }
+      ],
+      "described": true,
+      "hidden": false,
+      "id": "icam-540-ask-the-camera-on-device-vlm",
+      "boards": [
+        {
+          "slug": "icam-540-30w",
+          "vendor": "NVIDIA",
+          "name": "Edge AI Camera",
+          "maker": "Advantech",
+          "integrator": "Advantech",
+          "partNumber": "ICAM-540-30W",
+          "image": "https://apn-portal.my.salesforce.com/servlet/servlet.ImageServer?id=015aq000000IvZJAA0&oid=00DE0000000c48tMAA"
+        }
+      ],
+      "board": {
+        "slug": "icam-540-30w",
+        "vendor": "NVIDIA",
+        "name": "Edge AI Camera",
+        "maker": "Advantech",
+        "integrator": "Advantech",
+        "partNumber": "ICAM-540-30W",
+        "image": "https://apn-portal.my.salesforce.com/servlet/servlet.ImageServer?id=015aq000000IvZJAA0&oid=00DE0000000c48tMAA"
+      },
+      "manufacturers": [
+        "NVIDIA"
+      ],
+      "makers": [
+        "Advantech"
+      ]
+    },
+    {
+      "repo": "iotc-python-lite-snap-examples",
+      "url": "https://github.com/avnet-iotconnect/iotc-python-lite-snap-examples/tree/main/examples/advantech-icam540-vision-arena",
+      "displayName": "iCAM-540 — Vision Arena (Multi-Stream Analytics)",
+      "description": "DeepStream analytics on the Advantech iCAM-540: PeopleNet with the NvDCF tracker counts line crossings, zone occupancy, dwell time and engagement on the live camera, with the zone and counting line movable from the cloud. A load dial on the /IOTCONNECT dashboard adds looping 1080p streams, swaps models and TensorRT precision, and shows per-stream FPS, GPU load, power and temperature as the Jetson Orin fills up.",
+      "category": "sample",
+      "status": "beta",
+      "release": null,
+      "languages": [
+        "Python"
+      ],
+      "features": [
+        "edge-ai",
+        "object-detection",
+        "snap",
+        "vision"
+      ],
+      "stars": 1,
+      "updated": "2026-08-09T01:15:36Z",
+      "image": null,
+      "dashboards": [],
+      "photos": [],
+      "models": [
+        {
+          "slug": "peoplenet",
+          "name": "NVIDIA PeopleNet (TAO)",
+          "task": "people detection & tracking",
+          "framework": "DeepStream / TensorRT",
+          "vendor": "NVIDIA",
+          "link": "https://catalog.ngc.nvidia.com/orgs/nvidia/teams/tao/models/peoplenet"
+        }
+      ],
+      "described": true,
+      "hidden": false,
+      "id": "icam-540-vision-arena-multi-stream-analytics",
+      "boards": [
+        {
+          "slug": "icam-540-30w",
+          "vendor": "NVIDIA",
+          "name": "Edge AI Camera",
+          "maker": "Advantech",
+          "integrator": "Advantech",
+          "partNumber": "ICAM-540-30W",
+          "image": "https://apn-portal.my.salesforce.com/servlet/servlet.ImageServer?id=015aq000000IvZJAA0&oid=00DE0000000c48tMAA"
+        }
+      ],
+      "board": {
+        "slug": "icam-540-30w",
+        "vendor": "NVIDIA",
+        "name": "Edge AI Camera",
+        "maker": "Advantech",
+        "integrator": "Advantech",
+        "partNumber": "ICAM-540-30W",
+        "image": "https://apn-portal.my.salesforce.com/servlet/servlet.ImageServer?id=015aq000000IvZJAA0&oid=00DE0000000c48tMAA"
+      },
+      "manufacturers": [
+        "NVIDIA"
+      ],
+      "makers": [
+        "Advantech"
+      ]
+    },
+    {
+      "repo": "iotc-python-lite-snap-examples",
+      "url": "https://github.com/avnet-iotconnect/iotc-python-lite-snap-examples/tree/main/examples/microchip-curiosity-pic64gx1000",
+      "displayName": "PIC64GX Curiosity — Snap Vision, Sensor & CPU Monitor",
+      "description": "Connects the 64-bit RISC-V Curiosity PIC64GX1000 Kit running Ubuntu 24.04 to /IOTCONNECT through the iotconnect snap, with no SDK code, credential handling or cross-compilation in the application. Three independent apps share one socket and one dashboard: a PHT Click (MS8607) environment sensor, CPU performance telemetry, and an OpenCV person and face detection pipeline whose model, source and confidence are set from the cloud.",
+      "category": "sample",
+      "status": "beta",
+      "release": null,
+      "languages": [
+        "Python"
+      ],
+      "features": [
+        "clicks",
+        "edge-ai",
+        "mpu",
+        "sensors",
+        "snap",
+        "vision"
+      ],
+      "stars": 1,
+      "updated": "2026-08-09T01:15:36Z",
+      "image": null,
+      "dashboards": [
+        "https://raw.githubusercontent.com/avnet-iotconnect/iotc-python-lite-snap-examples/main/examples/microchip-curiosity-pic64gx1000/media/dashboard.png"
+      ],
+      "photos": [],
+      "models": [],
+      "described": true,
+      "hidden": false,
+      "id": "pic64gx-curiosity-snap-vision-sensor-cpu-monitor",
+      "boards": [
+        {
+          "slug": "curiosity-pic64gx1000-kit",
+          "vendor": "Microchip",
+          "name": "PIC64GX Curiosity Kit",
+          "maker": "Microchip",
+          "partNumber": "CURIOSITY-PIC64GX1000-KIT",
+          "image": "https://saleshosted.z13.web.core.windows.net/images/boards/CURIOSITY-PIC64GX1000-KIT.png",
+          "imageLocal": "assets/boards/CURIOSITY-PIC64GX1000-KIT.png"
+        }
+      ],
+      "board": {
+        "slug": "curiosity-pic64gx1000-kit",
+        "vendor": "Microchip",
+        "name": "PIC64GX Curiosity Kit",
+        "maker": "Microchip",
+        "partNumber": "CURIOSITY-PIC64GX1000-KIT",
+        "image": "https://saleshosted.z13.web.core.windows.net/images/boards/CURIOSITY-PIC64GX1000-KIT.png",
+        "imageLocal": "assets/boards/CURIOSITY-PIC64GX1000-KIT.png"
+      },
+      "manufacturers": [
+        "Microchip"
+      ],
+      "makers": [
+        "Microchip"
+      ]
+    },
+    {
+      "repo": "iotc-python-lite-snap-examples",
+      "url": "https://github.com/avnet-iotconnect/iotc-python-lite-snap-examples/tree/main/examples/brainboxes-bb400",
+      "displayName": "Brainboxes BB-400 — Smart Asset Monitoring (KPI & Sensors)",
+      "description": "Brings the Brainboxes BB-400 industrial edge controller into /IOTCONNECT Smart Asset Monitoring through the iotconnect snap. A Cockpit plug-in streams the controller's digital I/O, counters and system health to the cloud, and the included KPI and sensor guide shows how to wire 4-20 mA and voltage sensors through an ED-549 analog module and turn the telemetry into uptime, compliance and utilization KPIs.",
+      "category": "sample",
+      "status": "beta",
+      "release": null,
+      "languages": [
+        "JavaScript"
+      ],
+      "features": [
+        "gateway",
+        "industrial",
+        "sensors",
+        "snap"
+      ],
+      "stars": 1,
+      "updated": "2026-08-09T01:15:36Z",
+      "image": null,
+      "dashboards": [],
+      "photos": [],
+      "models": [],
+      "described": true,
+      "hidden": false,
+      "id": "brainboxes-bb-400-smart-asset-monitoring-kpi-sensors",
+      "boards": [
+        {
+          "slug": "bb-400",
+          "vendor": "Broadcom",
+          "name": "Brainboxes BB-400 Industrial Edge Controller",
+          "maker": "Brainboxes",
+          "integrator": "Brainboxes",
+          "partNumber": "BB-400",
+          "imageLocal": "assets/boards/BB-400.jpg"
+        }
+      ],
+      "board": {
+        "slug": "bb-400",
+        "vendor": "Broadcom",
+        "name": "Brainboxes BB-400 Industrial Edge Controller",
+        "maker": "Brainboxes",
+        "integrator": "Brainboxes",
+        "partNumber": "BB-400",
+        "imageLocal": "assets/boards/BB-400.jpg"
+      },
+      "manufacturers": [
+        "Broadcom"
+      ],
+      "makers": [
+        "Brainboxes"
+      ]
+    },
+    {
+      "repo": "iotc-python-lite-snap-examples",
+      "url": "https://github.com/avnet-iotconnect/iotc-python-lite-snap-examples/tree/main/examples/amd",
+      "displayName": "Ryzen AI — Playing Cards Detection (ONNX)",
+      "description": "Camera demo for AMD Ryzen AI systems on Ubuntu that recognizes playing cards with a YOLO ONNX model and streams flat detection telemetry to /IOTCONNECT through the iotconnect snap socket. It runs CPU-only by default for reliability, reads class names straight from the ONNX metadata, and includes a helper that exports Ultralytics weights to ONNX.",
+      "category": "sample",
+      "status": "experimental",
+      "release": null,
+      "languages": [
+        "Python"
+      ],
+      "features": [
+        "edge-ai",
+        "object-detection",
+        "snap",
+        "vision"
+      ],
+      "stars": 1,
+      "updated": "2026-08-09T01:15:36Z",
+      "image": "assets/tech/iotc-lite-snap.svg",
+      "dashboards": [],
+      "photos": [],
+      "models": [
+        {
+          "slug": "yolov8",
+          "name": "YOLOv8 (Ultralytics)",
+          "task": "object detection",
+          "framework": "ONNX / TFLite / Hexagon NPU",
+          "vendor": "Ultralytics",
+          "link": "https://docs.ultralytics.com"
+        }
+      ],
+      "described": true,
+      "hidden": false,
+      "id": "ryzen-ai-playing-cards-detection-onnx",
+      "boards": [],
+      "board": null,
+      "manufacturers": [],
+      "makers": []
+    },
+    {
+      "repo": "arduino-opta-demo",
+      "url": "https://github.com/avnet-iotconnect/arduino-opta-demo",
+      "displayName": "Arduino Opta — Cloud-Controlled Relays & Live Inputs (Zephyr)",
+      "description": "Connects the Arduino Opta WiFi micro PLC to /IOTCONNECT over Ethernet with Zephyr RTOS firmware. It reports the voltage at all 8 input terminals, the 4 relay states, the user button and device health, and lets you switch the relays and the user LED from the cloud. The Opta generates its own private key and certificate on the device, so the prebuilt image holds no credentials and works with any account; a ready-made dashboard is included.",
+      "category": "sample",
+      "status": "beta",
+      "release": "v1.0.0",
+      "languages": [
+        "C"
+      ],
+      "features": [
+        "industrial",
+        "mcu",
+        "x509",
+        "zephyr"
+      ],
+      "stars": 0,
+      "updated": "2026-12-17T23:24:40Z",
+      "image": null,
+      "dashboards": [
+        "https://raw.githubusercontent.com/avnet-iotconnect/arduino-opta-demo/main/media/dashboard.png"
+      ],
+      "photos": [],
+      "models": [],
+      "described": true,
+      "hidden": false,
+      "id": "arduino-opta-cloud-controlled-relays-live-inputs-zephyr",
+      "boards": [
+        {
+          "slug": "afx00002",
+          "vendor": "STMicroelectronics",
+          "name": "Arduino Opta WiFi",
+          "maker": "Arduino",
+          "integrator": "Arduino",
+          "partNumber": "AFX00002",
+          "image": "https://raw.githubusercontent.com/avnet-iotconnect/arduino-opta-demo/main/media/opta-wifi.jpg"
+        }
+      ],
+      "board": {
+        "slug": "afx00002",
+        "vendor": "STMicroelectronics",
+        "name": "Arduino Opta WiFi",
+        "maker": "Arduino",
+        "integrator": "Arduino",
+        "partNumber": "AFX00002",
+        "image": "https://raw.githubusercontent.com/avnet-iotconnect/arduino-opta-demo/main/media/opta-wifi.jpg"
+      },
+      "manufacturers": [
+        "STMicroelectronics"
       ],
       "makers": [
         "Arduino"

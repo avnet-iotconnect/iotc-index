@@ -1,6 +1,6 @@
 # /IOTCONNECT Index — Audit Report
 
-_Generated 2026-12-10T21:45:14Z_  ·  254 listings · 113 boards (104 in use) · 17 manufacturers · 439 resources
+_Generated 2026-12-18T04:10:41Z_  ·  261 listings · 114 boards (105 in use) · 17 manufacturers · 456 resources
 
 ## ⚠ Boards referenced but missing from the Boards sheet
 - none — every referenced board is defined.
