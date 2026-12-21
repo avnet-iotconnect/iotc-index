@@ -1,6 +1,6 @@
 # /IOTCONNECT Index — Audit Report
 
-_Generated 2026-12-18T04:10:41Z_  ·  261 listings · 114 boards (105 in use) · 17 manufacturers · 456 resources
+_Generated 2026-12-21T16:36:29Z_  ·  261 listings · 114 boards (105 in use) · 17 manufacturers · 456 resources
 
 ## ⚠ Boards referenced but missing from the Boards sheet
 - none — every referenced board is defined.
@@ -20,7 +20,7 @@ _Generated 2026-12-18T04:10:41Z_  ·  261 listings · 114 boards (105 in use) ·
 - NXP · NXP MaaXBoard Mini (AES-MC-SBC-IMX8MINI-G)
 
 ## Org repos with no listing (candidates to add)
-- none — every public repo has a listing.
+- iotc-edgeai-spell-bot — Robotic arm demo with computer Vision and local LLM supporting NXP FRDM-iMX95
 
 ## ⚠ Broken GitHub links (404)
 - none — every GitHub link resolves.
